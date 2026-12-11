@@ -1,4 +1,4 @@
-[2J[0;0HRequests      [total, rate, throughput]         1509, 1501.53, 1497.32
+Requests      [total, rate, throughput]         1509, 1501.53, 1497.32
 Duration      [total, attack, wait]             1.008s, 1.005s, 2.825ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.407ms, 1.837ms, 1.779ms, 2.159ms, 2.367ms, 2.948ms, 7.54ms
 Bytes In      [total, mean]                     30336936, 20104.00
@@ -6,7 +6,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:1509  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         3011, 1500.89, 1499.54
+Requests      [total, rate, throughput]         3011, 1500.89, 1499.54
 Duration      [total, attack, wait]             2.008s, 2.006s, 1.808ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.332ms, 1.828ms, 1.751ms, 2.167ms, 2.409ms, 3.509ms, 7.54ms
 Bytes In      [total, mean]                     60533144, 20104.00
@@ -14,7 +14,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:3011  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         4511, 1500.57, 1499.78
+Requests      [total, rate, throughput]         4511, 1500.57, 1499.78
 Duration      [total, attack, wait]             3.008s, 3.006s, 1.593ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.332ms, 1.787ms, 1.703ms, 2.117ms, 2.329ms, 3.171ms, 8.578ms
 Bytes In      [total, mean]                     90689144, 20104.00
@@ -22,7 +22,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:4511  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         6011, 1500.45, 1499.89
+Requests      [total, rate, throughput]         6011, 1500.45, 1499.89
 Duration      [total, attack, wait]             4.008s, 4.006s, 1.502ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.332ms, 1.758ms, 1.674ms, 2.087ms, 2.277ms, 2.961ms, 8.578ms
 Bytes In      [total, mean]                     120845144, 20104.00
@@ -30,7 +30,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:6011  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         7511, 1500.30, 1499.85
+Requests      [total, rate, throughput]         7511, 1500.30, 1499.85
 Duration      [total, attack, wait]             5.008s, 5.006s, 1.525ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.33ms, 1.735ms, 1.653ms, 2.062ms, 2.245ms, 2.823ms, 8.578ms
 Bytes In      [total, mean]                     151001144, 20104.00
@@ -38,7 +38,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:7511  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         9010, 1500.12, 1499.73
+Requests      [total, rate, throughput]         9010, 1500.12, 1499.73
 Duration      [total, attack, wait]             6.008s, 6.006s, 1.539ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.33ms, 1.732ms, 1.647ms, 2.061ms, 2.254ms, 2.891ms, 8.578ms
 Bytes In      [total, mean]                     181137040, 20104.00
@@ -46,7 +46,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:9010  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         10511, 1500.21, 1499.86
+Requests      [total, rate, throughput]         10511, 1500.21, 1499.86
 Duration      [total, attack, wait]             7.008s, 7.006s, 1.609ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.33ms, 1.749ms, 1.673ms, 2.074ms, 2.267ms, 2.978ms, 8.578ms
 Bytes In      [total, mean]                     211313144, 20104.00
@@ -54,7 +54,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:10511  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         12010, 1500.08, 1499.71
+Requests      [total, rate, throughput]         12010, 1500.08, 1499.71
 Duration      [total, attack, wait]             8.008s, 8.006s, 1.954ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.33ms, 1.753ms, 1.679ms, 2.073ms, 2.268ms, 2.932ms, 8.578ms
 Bytes In      [total, mean]                     241449040, 20104.00
@@ -62,7 +62,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:12010  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         13511, 1500.19, 1499.91
+Requests      [total, rate, throughput]         13511, 1500.19, 1499.91
 Duration      [total, attack, wait]             9.008s, 9.006s, 1.703ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.33ms, 1.749ms, 1.678ms, 2.067ms, 2.256ms, 2.867ms, 8.578ms
 Bytes In      [total, mean]                     271625144, 20104.00
@@ -70,7 +70,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:13511  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         15010, 1500.12, 1499.86
+Requests      [total, rate, throughput]         15010, 1500.12, 1499.86
 Duration      [total, attack, wait]             10.008s, 10.006s, 1.787ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.33ms, 1.754ms, 1.686ms, 2.071ms, 2.258ms, 2.844ms, 8.578ms
 Bytes In      [total, mean]                     301761040, 20104.00
@@ -78,7 +78,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:15010  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         16511, 1500.16, 1499.96
+Requests      [total, rate, throughput]         16511, 1500.16, 1499.96
 Duration      [total, attack, wait]             11.008s, 11.006s, 1.478ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.33ms, 1.757ms, 1.694ms, 2.073ms, 2.257ms, 2.8ms, 8.578ms
 Bytes In      [total, mean]                     331937144, 20104.00
@@ -86,7 +86,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:16511  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         18011, 1500.08, 1499.89
+Requests      [total, rate, throughput]         18011, 1500.08, 1499.89
 Duration      [total, attack, wait]             12.008s, 12.007s, 1.541ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.33ms, 1.757ms, 1.696ms, 2.072ms, 2.256ms, 2.782ms, 8.578ms
 Bytes In      [total, mean]                     362093144, 20104.00
@@ -94,7 +94,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:18011  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         19511, 1500.10, 1499.92
+Requests      [total, rate, throughput]         19511, 1500.10, 1499.92
 Duration      [total, attack, wait]             13.008s, 13.006s, 1.582ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.33ms, 1.755ms, 1.694ms, 2.069ms, 2.253ms, 2.765ms, 8.578ms
 Bytes In      [total, mean]                     392249144, 20104.00
@@ -102,7 +102,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:19511  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         21010, 1500.05, 1499.82
+Requests      [total, rate, throughput]         21010, 1500.05, 1499.82
 Duration      [total, attack, wait]             14.008s, 14.006s, 2.153ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.33ms, 1.752ms, 1.691ms, 2.065ms, 2.246ms, 2.75ms, 8.578ms
 Bytes In      [total, mean]                     422385040, 20104.00
@@ -110,7 +110,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:21010  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         22512, 1500.08, 1499.91
+Requests      [total, rate, throughput]         22512, 1500.08, 1499.91
 Duration      [total, attack, wait]             15.009s, 15.007s, 1.671ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.33ms, 1.75ms, 1.688ms, 2.063ms, 2.243ms, 2.736ms, 8.578ms
 Bytes In      [total, mean]                     452581248, 20104.00
@@ -118,7 +118,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:22512  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         24011, 1500.11, 1499.96
+Requests      [total, rate, throughput]         24011, 1500.11, 1499.96
 Duration      [total, attack, wait]             16.008s, 16.006s, 1.584ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.33ms, 1.747ms, 1.685ms, 2.061ms, 2.237ms, 2.717ms, 8.578ms
 Bytes In      [total, mean]                     482717144, 20104.00
@@ -126,7 +126,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:24011  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         25511, 1500.11, 1499.97
+Requests      [total, rate, throughput]         25511, 1500.11, 1499.97
 Duration      [total, attack, wait]             17.008s, 17.006s, 1.503ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.33ms, 1.745ms, 1.68ms, 2.062ms, 2.237ms, 2.737ms, 8.578ms
 Bytes In      [total, mean]                     512873144, 20104.00
@@ -134,7 +134,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:25511  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         27011, 1500.10, 1499.98
+Requests      [total, rate, throughput]         27011, 1500.10, 1499.98
 Duration      [total, attack, wait]             18.008s, 18.006s, 1.444ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 1.739ms, 1.672ms, 2.054ms, 2.228ms, 2.717ms, 8.578ms
 Bytes In      [total, mean]                     543029144, 20104.00
@@ -142,7 +142,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:27011  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         28511, 1500.07, 1499.93
+Requests      [total, rate, throughput]         28511, 1500.07, 1499.93
 Duration      [total, attack, wait]             19.008s, 19.006s, 1.82ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 1.736ms, 1.671ms, 2.047ms, 2.221ms, 2.701ms, 8.578ms
 Bytes In      [total, mean]                     573185144, 20104.00
@@ -150,7 +150,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:28511  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         30010, 1500.05, 1499.93
+Requests      [total, rate, throughput]         30010, 1500.05, 1499.93
 Duration      [total, attack, wait]             20.008s, 20.006s, 1.64ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 1.732ms, 1.665ms, 2.042ms, 2.215ms, 2.692ms, 8.578ms
 Bytes In      [total, mean]                     603321040, 20104.00
@@ -158,7 +158,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:30010  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         31510, 1500.07, 1499.96
+Requests      [total, rate, throughput]         31510, 1500.07, 1499.96
 Duration      [total, attack, wait]             21.007s, 21.006s, 1.45ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 1.727ms, 1.66ms, 2.036ms, 2.208ms, 2.678ms, 8.578ms
 Bytes In      [total, mean]                     633477040, 20104.00
@@ -166,7 +166,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:31510  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         33011, 1500.05, 1499.95
+Requests      [total, rate, throughput]         33011, 1500.05, 1499.95
 Duration      [total, attack, wait]             22.008s, 22.007s, 1.529ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 1.725ms, 1.657ms, 2.036ms, 2.207ms, 2.673ms, 8.578ms
 Bytes In      [total, mean]                     663653144, 20104.00
@@ -174,7 +174,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:33011  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         34511, 1500.07, 1499.97
+Requests      [total, rate, throughput]         34511, 1500.07, 1499.97
 Duration      [total, attack, wait]             23.008s, 23.006s, 1.572ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 1.722ms, 1.652ms, 2.033ms, 2.203ms, 2.661ms, 8.578ms
 Bytes In      [total, mean]                     693809144, 20104.00
@@ -182,7 +182,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:34511  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         36011, 1500.03, 1499.93
+Requests      [total, rate, throughput]         36011, 1500.03, 1499.93
 Duration      [total, attack, wait]             24.008s, 24.007s, 1.617ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 1.721ms, 1.651ms, 2.033ms, 2.202ms, 2.654ms, 8.578ms
 Bytes In      [total, mean]                     723965144, 20104.00
@@ -190,7 +190,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:36011  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         37511, 1500.05, 1499.96
+Requests      [total, rate, throughput]         37511, 1500.05, 1499.96
 Duration      [total, attack, wait]             25.008s, 25.006s, 1.494ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 1.72ms, 1.65ms, 2.033ms, 2.204ms, 2.652ms, 8.578ms
 Bytes In      [total, mean]                     754121144, 20104.00
@@ -198,7 +198,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:37511  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         39011, 1500.06, 1499.97
+Requests      [total, rate, throughput]         39011, 1500.06, 1499.97
 Duration      [total, attack, wait]             26.008s, 26.006s, 1.456ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 1.719ms, 1.648ms, 2.031ms, 2.201ms, 2.648ms, 8.578ms
 Bytes In      [total, mean]                     784277144, 20104.00
@@ -206,7 +206,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:39011  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         40511, 1500.04, 1499.93
+Requests      [total, rate, throughput]         40511, 1500.04, 1499.93
 Duration      [total, attack, wait]             27.009s, 27.007s, 1.997ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 1.716ms, 1.645ms, 2.029ms, 2.197ms, 2.638ms, 8.578ms
 Bytes In      [total, mean]                     814433144, 20104.00
@@ -214,7 +214,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:40511  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         42011, 1500.06, 1499.97
+Requests      [total, rate, throughput]         42011, 1500.06, 1499.97
 Duration      [total, attack, wait]             28.008s, 28.006s, 1.664ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 1.715ms, 1.643ms, 2.027ms, 2.194ms, 2.628ms, 8.578ms
 Bytes In      [total, mean]                     844589144, 20104.00
@@ -222,7 +222,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:42011  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         43511, 1500.06, 1499.97
+Requests      [total, rate, throughput]         43511, 1500.06, 1499.97
 Duration      [total, attack, wait]             29.008s, 29.006s, 1.627ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 1.714ms, 1.643ms, 2.027ms, 2.194ms, 2.627ms, 8.578ms
 Bytes In      [total, mean]                     874745144, 20104.00
@@ -230,7 +230,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:43511  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         45011, 1500.05, 1499.98
+Requests      [total, rate, throughput]         45011, 1500.05, 1499.98
 Duration      [total, attack, wait]             30.008s, 30.006s, 1.449ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 1.711ms, 1.639ms, 2.023ms, 2.188ms, 2.618ms, 8.578ms
 Bytes In      [total, mean]                     904901144, 20104.00
@@ -238,7 +238,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:45011  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         46512, 1500.05, 1499.97
+Requests      [total, rate, throughput]         46512, 1500.05, 1499.97
 Duration      [total, attack, wait]             31.009s, 31.007s, 1.792ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 1.712ms, 1.64ms, 2.024ms, 2.188ms, 2.62ms, 8.578ms
 Bytes In      [total, mean]                     935077248, 20104.00
@@ -246,7 +246,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:46512  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         48010, 1500.05, 1499.97
+Requests      [total, rate, throughput]         48010, 1500.05, 1499.97
 Duration      [total, attack, wait]             32.007s, 32.006s, 1.553ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 1.847ms, 1.647ms, 2.054ms, 2.243ms, 3.178ms, 93.633ms
 Bytes In      [total, mean]                     965193040, 20104.00
@@ -254,7 +254,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:48010  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         49475, 1499.54, 1498.90
+Requests      [total, rate, throughput]         49475, 1499.54, 1498.90
 Duration      [total, attack, wait]             33.007s, 32.993s, 14.007ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.007ms, 1.654ms, 2.095ms, 2.336ms, 7.293ms, 125.928ms
 Bytes In      [total, mean]                     994645400, 20104.00
@@ -262,7 +262,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:49475  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         51010, 1500.05, 1499.91
+Requests      [total, rate, throughput]         51010, 1500.05, 1499.91
 Duration      [total, attack, wait]             34.009s, 34.005s, 3.338ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.453ms, 1.664ms, 2.184ms, 2.72ms, 20.525ms, 243.033ms
 Bytes In      [total, mean]                     1025505040, 20104.00
@@ -270,7 +270,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:51010  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         52509, 1500.02, 1499.93
+Requests      [total, rate, throughput]         52509, 1500.02, 1499.93
 Duration      [total, attack, wait]             35.008s, 35.005s, 2.191ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.459ms, 1.672ms, 2.233ms, 2.939ms, 20.075ms, 243.033ms
 Bytes In      [total, mean]                     1055640936, 20104.00
@@ -278,7 +278,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:52509  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         54006, 1499.94, 1499.81
+Requests      [total, rate, throughput]         54006, 1499.94, 1499.81
 Duration      [total, attack, wait]             36.008s, 36.006s, 2.919ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.466ms, 1.68ms, 2.281ms, 3.212ms, 19.618ms, 243.033ms
 Bytes In      [total, mean]                     1085736624, 20104.00
@@ -286,7 +286,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:54006  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         55510, 1500.04, 1499.96
+Requests      [total, rate, throughput]         55510, 1500.04, 1499.96
 Duration      [total, attack, wait]             37.008s, 37.006s, 1.77ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.464ms, 1.686ms, 2.312ms, 3.366ms, 19.166ms, 243.033ms
 Bytes In      [total, mean]                     1115973040, 20104.00
@@ -294,7 +294,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:55510  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         57010, 1500.05, 1499.98
+Requests      [total, rate, throughput]         57010, 1500.05, 1499.98
 Duration      [total, attack, wait]             38.007s, 38.006s, 1.72ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.451ms, 1.692ms, 2.314ms, 3.301ms, 18.716ms, 243.033ms
 Bytes In      [total, mean]                     1146129040, 20104.00
@@ -302,7 +302,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:57010  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         58510, 1500.02, 1499.95
+Requests      [total, rate, throughput]         58510, 1500.02, 1499.95
 Duration      [total, attack, wait]             39.008s, 39.006s, 1.961ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.439ms, 1.698ms, 2.319ms, 3.222ms, 18.265ms, 243.033ms
 Bytes In      [total, mean]                     1176285040, 20104.00
@@ -310,7 +310,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:58510  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         60011, 1500.03, 1499.97
+Requests      [total, rate, throughput]         60011, 1500.03, 1499.97
 Duration      [total, attack, wait]             40.008s, 40.007s, 1.594ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.426ms, 1.702ms, 2.322ms, 3.15ms, 17.814ms, 243.033ms
 Bytes In      [total, mean]                     1206461144, 20104.00
@@ -318,7 +318,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:60011  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         61511, 1500.04, 1499.97
+Requests      [total, rate, throughput]         61511, 1500.04, 1499.97
 Duration      [total, attack, wait]             41.008s, 41.006s, 2.031ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.412ms, 1.705ms, 2.318ms, 3.076ms, 17.363ms, 243.033ms
 Bytes In      [total, mean]                     1236617144, 20104.00
@@ -326,7 +326,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:61511  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         63010, 1500.04, 1499.97
+Requests      [total, rate, throughput]         63010, 1500.04, 1499.97
 Duration      [total, attack, wait]             42.008s, 42.006s, 2.037ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.399ms, 1.708ms, 2.315ms, 3.027ms, 16.913ms, 243.033ms
 Bytes In      [total, mean]                     1266753040, 20104.00
@@ -334,7 +334,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:63010  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         64510, 1500.03, 1499.95
+Requests      [total, rate, throughput]         64510, 1500.03, 1499.95
 Duration      [total, attack, wait]             43.008s, 43.006s, 2.235ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.387ms, 1.711ms, 2.313ms, 3.008ms, 16.462ms, 243.033ms
 Bytes In      [total, mean]                     1296909040, 20104.00
@@ -342,7 +342,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:64510  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         66011, 1500.02, 1499.96
+Requests      [total, rate, throughput]         66011, 1500.02, 1499.96
 Duration      [total, attack, wait]             44.009s, 44.007s, 1.911ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.377ms, 1.715ms, 2.312ms, 2.992ms, 16.012ms, 243.033ms
 Bytes In      [total, mean]                     1327085144, 20104.00
@@ -350,7 +350,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:66011  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         67509, 1500.02, 1499.96
+Requests      [total, rate, throughput]         67509, 1500.02, 1499.96
 Duration      [total, attack, wait]             45.007s, 45.006s, 1.631ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.365ms, 1.718ms, 2.31ms, 2.972ms, 15.624ms, 243.033ms
 Bytes In      [total, mean]                     1357200936, 20104.00
@@ -358,7 +358,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:67509  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         69011, 1500.02, 1499.96
+Requests      [total, rate, throughput]         69011, 1500.02, 1499.96
 Duration      [total, attack, wait]             46.008s, 46.007s, 1.852ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.355ms, 1.721ms, 2.309ms, 2.942ms, 15.235ms, 243.033ms
 Bytes In      [total, mean]                     1387397144, 20104.00
@@ -366,7 +366,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:69011  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         70511, 1500.04, 1499.98
+Requests      [total, rate, throughput]         70511, 1500.04, 1499.98
 Duration      [total, attack, wait]             47.008s, 47.006s, 1.712ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.345ms, 1.723ms, 2.307ms, 2.911ms, 14.847ms, 243.033ms
 Bytes In      [total, mean]                     1417553144, 20104.00
@@ -374,7 +374,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:70511  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         72012, 1500.03, 1499.98
+Requests      [total, rate, throughput]         72012, 1500.03, 1499.98
 Duration      [total, attack, wait]             48.009s, 48.007s, 1.581ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.334ms, 1.725ms, 2.304ms, 2.877ms, 14.459ms, 243.033ms
 Bytes In      [total, mean]                     1447729248, 20104.00
@@ -382,7 +382,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:72012  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         73510, 1500.02, 1499.96
+Requests      [total, rate, throughput]         73510, 1500.02, 1499.96
 Duration      [total, attack, wait]             49.008s, 49.006s, 2.049ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.324ms, 1.726ms, 2.3ms, 2.843ms, 14.071ms, 243.033ms
 Bytes In      [total, mean]                     1477845040, 20104.00
@@ -390,7 +390,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:73510  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         75010, 1500.04, 1499.98
+Requests      [total, rate, throughput]         75010, 1500.04, 1499.98
 Duration      [total, attack, wait]             50.007s, 50.005s, 1.992ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.314ms, 1.727ms, 2.298ms, 2.817ms, 13.683ms, 243.033ms
 Bytes In      [total, mean]                     1508001040, 20104.00
@@ -398,7 +398,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:75010  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         76509, 1500.03, 1499.95
+Requests      [total, rate, throughput]         76509, 1500.03, 1499.95
 Duration      [total, attack, wait]             51.008s, 51.005s, 2.693ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.306ms, 1.729ms, 2.297ms, 2.804ms, 13.295ms, 243.033ms
 Bytes In      [total, mean]                     1538136936, 20104.00
@@ -406,7 +406,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:76509  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         78010, 1500.03, 1499.98
+Requests      [total, rate, throughput]         78010, 1500.03, 1499.98
 Duration      [total, attack, wait]             52.007s, 52.006s, 1.758ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.299ms, 1.732ms, 2.299ms, 2.794ms, 12.907ms, 243.033ms
 Bytes In      [total, mean]                     1568313040, 20104.00
@@ -414,7 +414,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:78010  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         79510, 1500.03, 1499.97
+Requests      [total, rate, throughput]         79510, 1500.03, 1499.97
 Duration      [total, attack, wait]             53.008s, 53.006s, 2.061ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.292ms, 1.735ms, 2.301ms, 2.787ms, 12.519ms, 243.033ms
 Bytes In      [total, mean]                     1598469040, 20104.00
@@ -422,7 +422,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:79510  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         81011, 1500.02, 1499.98
+Requests      [total, rate, throughput]         81011, 1500.02, 1499.98
 Duration      [total, attack, wait]             54.008s, 54.007s, 1.657ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.285ms, 1.738ms, 2.301ms, 2.775ms, 12.13ms, 243.033ms
 Bytes In      [total, mean]                     1628645144, 20104.00
@@ -430,7 +430,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:81011  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         82511, 1500.01, 1499.96
+Requests      [total, rate, throughput]         82511, 1500.01, 1499.96
 Duration      [total, attack, wait]             55.009s, 55.007s, 1.793ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.279ms, 1.74ms, 2.301ms, 2.765ms, 11.742ms, 243.033ms
 Bytes In      [total, mean]                     1658801144, 20104.00
@@ -438,7 +438,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:82511  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         84010, 1500.03, 1499.97
+Requests      [total, rate, throughput]         84010, 1500.03, 1499.97
 Duration      [total, attack, wait]             56.008s, 56.005s, 2.244ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.272ms, 1.744ms, 2.3ms, 2.758ms, 11.354ms, 243.033ms
 Bytes In      [total, mean]                     1688937040, 20104.00
@@ -446,7 +446,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:84010  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         85511, 1500.03, 1499.97
+Requests      [total, rate, throughput]         85511, 1500.03, 1499.97
 Duration      [total, attack, wait]             57.008s, 57.006s, 2.035ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.266ms, 1.747ms, 2.3ms, 2.748ms, 11.015ms, 243.033ms
 Bytes In      [total, mean]                     1719113144, 20104.00
@@ -454,7 +454,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:85511  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         87010, 1500.01, 1499.97
+Requests      [total, rate, throughput]         87010, 1500.01, 1499.97
 Duration      [total, attack, wait]             58.008s, 58.006s, 1.721ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.26ms, 1.749ms, 2.3ms, 2.739ms, 10.863ms, 243.033ms
 Bytes In      [total, mean]                     1749249040, 20104.00
@@ -462,7 +462,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:87010  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         88511, 1500.01, 1499.97
+Requests      [total, rate, throughput]         88511, 1500.01, 1499.97
 Duration      [total, attack, wait]             59.008s, 59.007s, 1.651ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.253ms, 1.75ms, 2.299ms, 2.729ms, 10.71ms, 243.033ms
 Bytes In      [total, mean]                     1779425144, 20104.00
@@ -470,7 +470,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:88511  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         90011, 1500.03, 1499.99
+Requests      [total, rate, throughput]         90011, 1500.03, 1499.99
 Duration      [total, attack, wait]             1m0s, 1m0s, 1.555ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.247ms, 1.751ms, 2.296ms, 2.715ms, 10.558ms, 243.033ms
 Bytes In      [total, mean]                     1809581144, 20104.00
@@ -478,7 +478,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:90011  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         91511, 1500.02, 1499.98
+Requests      [total, rate, throughput]         91511, 1500.02, 1499.98
 Duration      [total, attack, wait]             1m1s, 1m1s, 1.63ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.24ms, 1.752ms, 2.294ms, 2.701ms, 10.406ms, 243.033ms
 Bytes In      [total, mean]                     1839737144, 20104.00
@@ -486,7 +486,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:91511  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         93009, 1500.03, 1499.96
+Requests      [total, rate, throughput]         93009, 1500.03, 1499.96
 Duration      [total, attack, wait]             1m2s, 1m2s, 2.851ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.234ms, 1.752ms, 2.292ms, 2.691ms, 10.254ms, 243.033ms
 Bytes In      [total, mean]                     1869852936, 20104.00
@@ -494,7 +494,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:93009  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         94509, 1500.03, 1499.98
+Requests      [total, rate, throughput]         94509, 1500.03, 1499.98
 Duration      [total, attack, wait]             1m3s, 1m3s, 2.266ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.227ms, 1.752ms, 2.29ms, 2.676ms, 10.102ms, 243.033ms
 Bytes In      [total, mean]                     1900008936, 20104.00
@@ -502,7 +502,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:94509  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         96011, 1500.02, 1499.98
+Requests      [total, rate, throughput]         96011, 1500.02, 1499.98
 Duration      [total, attack, wait]             1m4s, 1m4s, 1.83ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.221ms, 1.752ms, 2.287ms, 2.664ms, 9.952ms, 243.033ms
 Bytes In      [total, mean]                     1930205144, 20104.00
@@ -510,7 +510,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:96011  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         97510, 1500.01, 1499.97
+Requests      [total, rate, throughput]         97510, 1500.01, 1499.97
 Duration      [total, attack, wait]             1m5s, 1m5s, 1.651ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.214ms, 1.751ms, 2.284ms, 2.652ms, 9.808ms, 243.033ms
 Bytes In      [total, mean]                     1960341040, 20104.00
@@ -518,7 +518,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:97510  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         99010, 1500.02, 1499.97
+Requests      [total, rate, throughput]         99010, 1500.02, 1499.97
 Duration      [total, attack, wait]             1m6s, 1m6s, 1.864ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.208ms, 1.75ms, 2.283ms, 2.645ms, 9.657ms, 243.033ms
 Bytes In      [total, mean]                     1990497040, 20104.00
@@ -526,7 +526,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:99010  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         100511, 1500.03, 1499.99
+Requests      [total, rate, throughput]         100511, 1500.03, 1499.99
 Duration      [total, attack, wait]             1m7s, 1m7s, 1.467ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.205ms, 1.752ms, 2.286ms, 2.656ms, 9.506ms, 243.033ms
 Bytes In      [total, mean]                     2020673144, 20104.00
@@ -534,7 +534,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:100511  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         102012, 1500.02, 1499.98
+Requests      [total, rate, throughput]         102012, 1500.02, 1499.98
 Duration      [total, attack, wait]             1m8s, 1m8s, 2.133ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.199ms, 1.751ms, 2.283ms, 2.644ms, 9.355ms, 243.033ms
 Bytes In      [total, mean]                     2050849248, 20104.00
@@ -542,7 +542,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:102012  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         103511, 1500.02, 1499.98
+Requests      [total, rate, throughput]         103511, 1500.02, 1499.98
 Duration      [total, attack, wait]             1m9s, 1m9s, 1.593ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.192ms, 1.75ms, 2.279ms, 2.631ms, 9.204ms, 243.033ms
 Bytes In      [total, mean]                     2080985144, 20104.00
@@ -550,7 +550,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:103511  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         105010, 1500.02, 1499.98
+Requests      [total, rate, throughput]         105010, 1500.02, 1499.98
 Duration      [total, attack, wait]             1m10s, 1m10s, 1.853ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.187ms, 1.751ms, 2.278ms, 2.627ms, 9.054ms, 243.033ms
 Bytes In      [total, mean]                     2111121040, 20104.00
@@ -558,7 +558,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:105010  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         106511, 1500.02, 1499.99
+Requests      [total, rate, throughput]         106511, 1500.02, 1499.99
 Duration      [total, attack, wait]             1m11s, 1m11s, 1.494ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.182ms, 1.751ms, 2.276ms, 2.622ms, 8.903ms, 243.033ms
 Bytes In      [total, mean]                     2141297144, 20104.00
@@ -566,7 +566,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:106511  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         108010, 1500.02, 1499.98
+Requests      [total, rate, throughput]         108010, 1500.02, 1499.98
 Duration      [total, attack, wait]             1m12s, 1m12s, 1.941ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.177ms, 1.751ms, 2.275ms, 2.618ms, 8.752ms, 243.033ms
 Bytes In      [total, mean]                     2171433040, 20104.00
@@ -574,7 +574,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:108010  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         109511, 1500.01, 1499.97
+Requests      [total, rate, throughput]         109511, 1500.01, 1499.97
 Duration      [total, attack, wait]             1m13s, 1m13s, 1.732ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.173ms, 1.752ms, 2.275ms, 2.615ms, 8.632ms, 243.033ms
 Bytes In      [total, mean]                     2201609144, 20104.00
@@ -582,7 +582,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:109511  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         111011, 1500.03, 1499.99
+Requests      [total, rate, throughput]         111011, 1500.03, 1499.99
 Duration      [total, attack, wait]             1m14s, 1m14s, 1.822ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.169ms, 1.753ms, 2.275ms, 2.613ms, 8.515ms, 243.033ms
 Bytes In      [total, mean]                     2231765144, 20104.00
@@ -590,7 +590,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:111011  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         112511, 1500.03, 1499.99
+Requests      [total, rate, throughput]         112511, 1500.03, 1499.99
 Duration      [total, attack, wait]             1m15s, 1m15s, 1.696ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.165ms, 1.754ms, 2.274ms, 2.61ms, 8.398ms, 243.033ms
 Bytes In      [total, mean]                     2261921144, 20104.00
@@ -598,7 +598,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:112511  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         114011, 1500.02, 1499.99
+Requests      [total, rate, throughput]         114011, 1500.02, 1499.99
 Duration      [total, attack, wait]             1m16s, 1m16s, 1.733ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.161ms, 1.754ms, 2.274ms, 2.606ms, 8.281ms, 243.033ms
 Bytes In      [total, mean]                     2292077144, 20104.00
@@ -606,7 +606,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:114011  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         115510, 1500.02, 1499.98
+Requests      [total, rate, throughput]         115510, 1500.02, 1499.98
 Duration      [total, attack, wait]             1m17s, 1m17s, 2.225ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.157ms, 1.756ms, 2.275ms, 2.605ms, 8.164ms, 243.033ms
 Bytes In      [total, mean]                     2322213040, 20104.00
@@ -614,7 +614,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:115510  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         117011, 1500.02, 1499.99
+Requests      [total, rate, throughput]         117011, 1500.02, 1499.99
 Duration      [total, attack, wait]             1m18s, 1m18s, 1.743ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.153ms, 1.756ms, 2.273ms, 2.601ms, 8.046ms, 243.033ms
 Bytes In      [total, mean]                     2352389144, 20104.00
@@ -622,7 +622,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:117011  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         118511, 1500.02, 1499.99
+Requests      [total, rate, throughput]         118511, 1500.02, 1499.99
 Duration      [total, attack, wait]             1m19s, 1m19s, 1.744ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.15ms, 1.757ms, 2.273ms, 2.599ms, 7.929ms, 243.033ms
 Bytes In      [total, mean]                     2382545144, 20104.00
@@ -630,7 +630,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:118511  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         120011, 1500.02, 1499.99
+Requests      [total, rate, throughput]         120011, 1500.02, 1499.99
 Duration      [total, attack, wait]             1m20s, 1m20s, 1.848ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.146ms, 1.757ms, 2.271ms, 2.595ms, 7.812ms, 243.033ms
 Bytes In      [total, mean]                     2412701144, 20104.00
@@ -638,7 +638,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:120011  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         121511, 1500.01, 1499.98
+Requests      [total, rate, throughput]         121511, 1500.01, 1499.98
 Duration      [total, attack, wait]             1m21s, 1m21s, 1.801ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.142ms, 1.757ms, 2.27ms, 2.592ms, 7.695ms, 243.033ms
 Bytes In      [total, mean]                     2442857144, 20104.00
@@ -646,7 +646,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:121511  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         123011, 1500.02, 1499.99
+Requests      [total, rate, throughput]         123011, 1500.02, 1499.99
 Duration      [total, attack, wait]             1m22s, 1m22s, 1.745ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.139ms, 1.758ms, 2.271ms, 2.589ms, 7.578ms, 243.033ms
 Bytes In      [total, mean]                     2473013144, 20104.00
@@ -654,7 +654,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:123011  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         124510, 1500.01, 1499.98
+Requests      [total, rate, throughput]         124510, 1500.01, 1499.98
 Duration      [total, attack, wait]             1m23s, 1m23s, 1.687ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.136ms, 1.759ms, 2.271ms, 2.586ms, 7.461ms, 243.033ms
 Bytes In      [total, mean]                     2503149040, 20104.00
@@ -662,7 +662,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:124510  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         126011, 1500.02, 1499.99
+Requests      [total, rate, throughput]         126011, 1500.02, 1499.99
 Duration      [total, attack, wait]             1m24s, 1m24s, 1.533ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.133ms, 1.76ms, 2.272ms, 2.584ms, 7.36ms, 243.033ms
 Bytes In      [total, mean]                     2533325144, 20104.00
@@ -670,7 +670,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:126011  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         127510, 1500.02, 1499.99
+Requests      [total, rate, throughput]         127510, 1500.02, 1499.99
 Duration      [total, attack, wait]             1m25s, 1m25s, 1.763ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.129ms, 1.76ms, 2.27ms, 2.58ms, 7.243ms, 243.033ms
 Bytes In      [total, mean]                     2563461040, 20104.00
@@ -678,7 +678,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:127510  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         129011, 1500.02, 1499.98
+Requests      [total, rate, throughput]         129011, 1500.02, 1499.98
 Duration      [total, attack, wait]             1m26s, 1m26s, 1.905ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.127ms, 1.761ms, 2.27ms, 2.578ms, 7.132ms, 243.033ms
 Bytes In      [total, mean]                     2593637144, 20104.00
@@ -686,7 +686,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:129011  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         130511, 1500.02, 1499.99
+Requests      [total, rate, throughput]         130511, 1500.02, 1499.99
 Duration      [total, attack, wait]             1m27s, 1m27s, 1.922ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.124ms, 1.762ms, 2.27ms, 2.576ms, 7.015ms, 243.033ms
 Bytes In      [total, mean]                     2623793144, 20104.00
@@ -694,7 +694,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:130511  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         132011, 1500.02, 1499.99
+Requests      [total, rate, throughput]         132011, 1500.02, 1499.99
 Duration      [total, attack, wait]             1m28s, 1m28s, 1.555ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.121ms, 1.762ms, 2.269ms, 2.572ms, 6.899ms, 243.033ms
 Bytes In      [total, mean]                     2653949144, 20104.00
@@ -702,7 +702,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:132011  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         133510, 1500.01, 1499.98
+Requests      [total, rate, throughput]         133510, 1500.01, 1499.98
 Duration      [total, attack, wait]             1m29s, 1m29s, 1.838ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.118ms, 1.763ms, 2.269ms, 2.571ms, 6.783ms, 243.033ms
 Bytes In      [total, mean]                     2684085040, 20104.00
@@ -710,7 +710,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:133510  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         135010, 1500.01, 1499.98
+Requests      [total, rate, throughput]         135010, 1500.01, 1499.98
 Duration      [total, attack, wait]             1m30s, 1m30s, 1.907ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.115ms, 1.763ms, 2.268ms, 2.568ms, 6.666ms, 243.033ms
 Bytes In      [total, mean]                     2714241040, 20104.00
@@ -718,7 +718,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:135010  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         136510, 1500.01, 1499.98
+Requests      [total, rate, throughput]         136510, 1500.01, 1499.98
 Duration      [total, attack, wait]             1m31s, 1m31s, 2.011ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.112ms, 1.764ms, 2.266ms, 2.563ms, 6.597ms, 243.033ms
 Bytes In      [total, mean]                     2744397040, 20104.00
@@ -726,7 +726,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:136510  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         138010, 1500.02, 1499.98
+Requests      [total, rate, throughput]         138010, 1500.02, 1499.98
 Duration      [total, attack, wait]             1m32s, 1m32s, 2.052ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.119ms, 1.765ms, 2.273ms, 2.581ms, 7.137ms, 243.033ms
 Bytes In      [total, mean]                     2774553040, 20104.00
@@ -734,7 +734,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:138010  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         139502, 1500.01, 1499.89
+Requests      [total, rate, throughput]         139502, 1500.01, 1499.89
 Duration      [total, attack, wait]             1m33s, 1m33s, 7.326ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.146ms, 1.769ms, 2.298ms, 2.648ms, 8.502ms, 243.033ms
 Bytes In      [total, mean]                     2804548208, 20104.00
@@ -742,7 +742,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:139502  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         141009, 1499.97, 1499.94
+Requests      [total, rate, throughput]         141009, 1499.97, 1499.94
 Duration      [total, attack, wait]             1m34s, 1m34s, 1.759ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.167ms, 1.771ms, 2.314ms, 2.721ms, 9.132ms, 243.033ms
 Bytes In      [total, mean]                     2834844936, 20104.00
@@ -750,7 +750,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:141009  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         142511, 1500.02, 1499.99
+Requests      [total, rate, throughput]         142511, 1500.02, 1499.99
 Duration      [total, attack, wait]             1m35s, 1m35s, 2.024ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.174ms, 1.771ms, 2.32ms, 2.754ms, 9.469ms, 243.033ms
 Bytes In      [total, mean]                     2865041144, 20104.00
@@ -758,7 +758,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:142511  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         144011, 1500.01, 1499.99
+Requests      [total, rate, throughput]         144011, 1500.01, 1499.99
 Duration      [total, attack, wait]             1m36s, 1m36s, 1.761ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.17ms, 1.771ms, 2.318ms, 2.745ms, 9.365ms, 243.033ms
 Bytes In      [total, mean]                     2895197144, 20104.00
@@ -766,7 +766,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:144011  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         145508, 1500.01, 1499.98
+Requests      [total, rate, throughput]         145508, 1500.01, 1499.98
 Duration      [total, attack, wait]             1m37s, 1m37s, 2.08ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.177ms, 1.773ms, 2.331ms, 2.794ms, 9.424ms, 243.033ms
 Bytes In      [total, mean]                     2925292832, 20104.00
@@ -774,7 +774,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:145508  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         147011, 1500.02, 1499.99
+Requests      [total, rate, throughput]         147011, 1500.02, 1499.99
 Duration      [total, attack, wait]             1m38s, 1m38s, 1.852ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.175ms, 1.773ms, 2.333ms, 2.799ms, 9.335ms, 243.033ms
 Bytes In      [total, mean]                     2955509144, 20104.00
@@ -782,7 +782,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:147011  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         148511, 1500.01, 1499.99
+Requests      [total, rate, throughput]         148511, 1500.01, 1499.99
 Duration      [total, attack, wait]             1m39s, 1m39s, 1.7ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.172ms, 1.774ms, 2.331ms, 2.791ms, 9.246ms, 243.033ms
 Bytes In      [total, mean]                     2985665144, 20104.00
@@ -790,7 +790,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:148511  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         150011, 1500.02, 1499.99
+Requests      [total, rate, throughput]         150011, 1500.02, 1499.99
 Duration      [total, attack, wait]             1m40s, 1m40s, 2.099ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.169ms, 1.775ms, 2.329ms, 2.784ms, 9.179ms, 243.033ms
 Bytes In      [total, mean]                     3015821144, 20104.00
@@ -798,7 +798,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:150011  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         151511, 1500.02, 1499.99
+Requests      [total, rate, throughput]         151511, 1500.02, 1499.99
 Duration      [total, attack, wait]             1m41s, 1m41s, 1.749ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.167ms, 1.776ms, 2.327ms, 2.777ms, 9.115ms, 243.033ms
 Bytes In      [total, mean]                     3045977144, 20104.00
@@ -806,7 +806,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:151511  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         153011, 1500.01, 1499.99
+Requests      [total, rate, throughput]         153011, 1500.01, 1499.99
 Duration      [total, attack, wait]             1m42s, 1m42s, 1.709ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.164ms, 1.777ms, 2.326ms, 2.769ms, 9.051ms, 243.033ms
 Bytes In      [total, mean]                     3076133144, 20104.00
@@ -814,7 +814,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:153011  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         154511, 1500.01, 1499.98
+Requests      [total, rate, throughput]         154511, 1500.01, 1499.98
 Duration      [total, attack, wait]             1m43s, 1m43s, 1.808ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.162ms, 1.778ms, 2.325ms, 2.763ms, 8.987ms, 243.033ms
 Bytes In      [total, mean]                     3106289144, 20104.00
@@ -822,7 +822,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:154511  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         156011, 1500.02, 1499.99
+Requests      [total, rate, throughput]         156011, 1500.02, 1499.99
 Duration      [total, attack, wait]             1m44s, 1m44s, 1.632ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.159ms, 1.778ms, 2.323ms, 2.755ms, 8.928ms, 243.033ms
 Bytes In      [total, mean]                     3136445144, 20104.00
@@ -830,7 +830,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:156011  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         157511, 1500.01, 1499.99
+Requests      [total, rate, throughput]         157511, 1500.01, 1499.99
 Duration      [total, attack, wait]             1m45s, 1m45s, 1.557ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.156ms, 1.778ms, 2.321ms, 2.748ms, 8.864ms, 243.033ms
 Bytes In      [total, mean]                     3166601144, 20104.00
@@ -838,7 +838,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:157511  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         159010, 1500.01, 1499.98
+Requests      [total, rate, throughput]         159010, 1500.01, 1499.98
 Duration      [total, attack, wait]             1m46s, 1m46s, 1.881ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.153ms, 1.778ms, 2.32ms, 2.739ms, 8.8ms, 243.033ms
 Bytes In      [total, mean]                     3196737040, 20104.00
@@ -846,7 +846,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:159010  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         160510, 1500.01, 1499.99
+Requests      [total, rate, throughput]         160510, 1500.01, 1499.99
 Duration      [total, attack, wait]             1m47s, 1m47s, 1.639ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.15ms, 1.778ms, 2.318ms, 2.732ms, 8.745ms, 243.033ms
 Bytes In      [total, mean]                     3226893040, 20104.00
@@ -854,7 +854,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:160510  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         162011, 1500.02, 1499.99
+Requests      [total, rate, throughput]         162011, 1500.02, 1499.99
 Duration      [total, attack, wait]             1m48s, 1m48s, 1.975ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.147ms, 1.778ms, 2.316ms, 2.724ms, 8.682ms, 243.033ms
 Bytes In      [total, mean]                     3257069144, 20104.00
@@ -862,7 +862,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:162011  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         163511, 1500.01, 1499.99
+Requests      [total, rate, throughput]         163511, 1500.01, 1499.99
 Duration      [total, attack, wait]             1m49s, 1m49s, 1.563ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.144ms, 1.778ms, 2.314ms, 2.717ms, 8.619ms, 243.033ms
 Bytes In      [total, mean]                     3287225144, 20104.00
@@ -870,7 +870,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:163511  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         165011, 1500.01, 1499.99
+Requests      [total, rate, throughput]         165011, 1500.01, 1499.99
 Duration      [total, attack, wait]             1m50s, 1m50s, 1.722ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.141ms, 1.779ms, 2.313ms, 2.71ms, 8.557ms, 243.033ms
 Bytes In      [total, mean]                     3317381144, 20104.00
@@ -878,7 +878,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:165011  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         166511, 1500.01, 1499.99
+Requests      [total, rate, throughput]         166511, 1500.01, 1499.99
 Duration      [total, attack, wait]             1m51s, 1m51s, 1.634ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.139ms, 1.779ms, 2.312ms, 2.703ms, 8.494ms, 243.033ms
 Bytes In      [total, mean]                     3347537144, 20104.00
@@ -886,7 +886,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:166511  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         168009, 1500.01, 1499.98
+Requests      [total, rate, throughput]         168009, 1500.01, 1499.98
 Duration      [total, attack, wait]             1m52s, 1m52s, 2.376ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.137ms, 1.781ms, 2.311ms, 2.697ms, 8.432ms, 243.033ms
 Bytes In      [total, mean]                     3377652936, 20104.00
@@ -894,7 +894,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:168009  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         169511, 1500.02, 1499.99
+Requests      [total, rate, throughput]         169511, 1500.02, 1499.99
 Duration      [total, attack, wait]             1m53s, 1m53s, 1.663ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.136ms, 1.782ms, 2.311ms, 2.695ms, 8.378ms, 243.033ms
 Bytes In      [total, mean]                     3407849144, 20104.00
@@ -902,7 +902,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:169511  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         171011, 1500.02, 1499.99
+Requests      [total, rate, throughput]         171011, 1500.02, 1499.99
 Duration      [total, attack, wait]             1m54s, 1m54s, 1.742ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.133ms, 1.781ms, 2.31ms, 2.687ms, 8.315ms, 243.033ms
 Bytes In      [total, mean]                     3438005144, 20104.00
@@ -910,7 +910,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:171011  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         172510, 1500.01, 1499.98
+Requests      [total, rate, throughput]         172510, 1500.01, 1499.98
 Duration      [total, attack, wait]             1m55s, 1m55s, 2.291ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.13ms, 1.781ms, 2.308ms, 2.68ms, 8.253ms, 243.033ms
 Bytes In      [total, mean]                     3468141040, 20104.00
@@ -918,7 +918,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:172510  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         174011, 1500.02, 1499.99
+Requests      [total, rate, throughput]         174011, 1500.02, 1499.99
 Duration      [total, attack, wait]             1m56s, 1m56s, 1.815ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.127ms, 1.781ms, 2.306ms, 2.674ms, 8.19ms, 243.033ms
 Bytes In      [total, mean]                     3498317144, 20104.00
@@ -926,7 +926,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:174011  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         175510, 1500.01, 1499.99
+Requests      [total, rate, throughput]         175510, 1500.01, 1499.99
 Duration      [total, attack, wait]             1m57s, 1m57s, 1.783ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.125ms, 1.781ms, 2.305ms, 2.668ms, 8.128ms, 243.033ms
 Bytes In      [total, mean]                     3528453040, 20104.00
@@ -934,7 +934,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:175510  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         177010, 1500.01, 1499.98
+Requests      [total, rate, throughput]         177010, 1500.01, 1499.98
 Duration      [total, attack, wait]             1m58s, 1m58s, 2.011ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.123ms, 1.782ms, 2.305ms, 2.663ms, 8.065ms, 243.033ms
 Bytes In      [total, mean]                     3558609040, 20104.00
@@ -942,7 +942,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:177010  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         178510, 1500.01, 1499.98
+Requests      [total, rate, throughput]         178510, 1500.01, 1499.98
 Duration      [total, attack, wait]             1m59s, 1m59s, 2.266ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.122ms, 1.783ms, 2.305ms, 2.658ms, 8.005ms, 243.033ms
 Bytes In      [total, mean]                     3588765040, 20104.00
@@ -950,7 +950,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:178510  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         180009, 1500.01, 1499.98
+Requests      [total, rate, throughput]         180009, 1500.01, 1499.98
 Duration      [total, attack, wait]             2m0s, 2m0s, 2.213ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.121ms, 1.783ms, 2.304ms, 2.656ms, 7.994ms, 243.033ms
 Bytes In      [total, mean]                     3618900936, 20104.00
@@ -958,7 +958,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:180009  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         181510, 1500.01, 1499.99
+Requests      [total, rate, throughput]         181510, 1500.01, 1499.99
 Duration      [total, attack, wait]             2m1s, 2m1s, 2.008ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.119ms, 1.783ms, 2.302ms, 2.653ms, 7.931ms, 243.033ms
 Bytes In      [total, mean]                     3649077040, 20104.00
@@ -966,7 +966,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:181510  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         183010, 1500.01, 1499.99
+Requests      [total, rate, throughput]         183010, 1500.01, 1499.99
 Duration      [total, attack, wait]             2m2s, 2m2s, 1.631ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.117ms, 1.784ms, 2.302ms, 2.651ms, 7.868ms, 243.033ms
 Bytes In      [total, mean]                     3679233040, 20104.00
@@ -974,7 +974,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:183010  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         184511, 1500.02, 1500.00
+Requests      [total, rate, throughput]         184511, 1500.02, 1500.00
 Duration      [total, attack, wait]             2m3s, 2m3s, 1.536ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.115ms, 1.785ms, 2.304ms, 2.647ms, 7.806ms, 243.033ms
 Bytes In      [total, mean]                     3709409144, 20104.00
@@ -982,7 +982,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:184511  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         186010, 1500.01, 1499.99
+Requests      [total, rate, throughput]         186010, 1500.01, 1499.99
 Duration      [total, attack, wait]             2m4s, 2m4s, 2.382ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.112ms, 1.784ms, 2.299ms, 2.643ms, 7.743ms, 243.033ms
 Bytes In      [total, mean]                     3739545040, 20104.00
@@ -990,7 +990,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:186010  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         187508, 1500.01, 1499.99
+Requests      [total, rate, throughput]         187508, 1500.01, 1499.99
 Duration      [total, attack, wait]             2m5s, 2m5s, 1.592ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.112ms, 1.784ms, 2.299ms, 2.642ms, 7.739ms, 243.033ms
 Bytes In      [total, mean]                     3769660832, 20104.00
@@ -998,7 +998,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:187508  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         189011, 1500.01, 1499.99
+Requests      [total, rate, throughput]         189011, 1500.01, 1499.99
 Duration      [total, attack, wait]             2m6s, 2m6s, 1.809ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.109ms, 1.783ms, 2.296ms, 2.639ms, 7.676ms, 243.033ms
 Bytes In      [total, mean]                     3799877144, 20104.00
@@ -1006,7 +1006,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:189011  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         190511, 1500.02, 1500.00
+Requests      [total, rate, throughput]         190511, 1500.02, 1500.00
 Duration      [total, attack, wait]             2m7s, 2m7s, 1.684ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.106ms, 1.783ms, 2.295ms, 2.636ms, 7.614ms, 243.033ms
 Bytes In      [total, mean]                     3830033144, 20104.00
@@ -1014,7 +1014,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:190511  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         192011, 1500.01, 1499.99
+Requests      [total, rate, throughput]         192011, 1500.01, 1499.99
 Duration      [total, attack, wait]             2m8s, 2m8s, 1.646ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.104ms, 1.782ms, 2.294ms, 2.632ms, 7.551ms, 243.033ms
 Bytes In      [total, mean]                     3860189144, 20104.00
@@ -1022,7 +1022,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:192011  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         193510, 1500.02, 1499.99
+Requests      [total, rate, throughput]         193510, 1500.02, 1499.99
 Duration      [total, attack, wait]             2m9s, 2m9s, 2.239ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.101ms, 1.782ms, 2.293ms, 2.629ms, 7.488ms, 243.033ms
 Bytes In      [total, mean]                     3890325040, 20104.00
@@ -1030,7 +1030,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:193510  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         195010, 1500.01, 1499.99
+Requests      [total, rate, throughput]         195010, 1500.01, 1499.99
 Duration      [total, attack, wait]             2m10s, 2m10s, 1.768ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.1ms, 1.782ms, 2.293ms, 2.626ms, 7.426ms, 243.033ms
 Bytes In      [total, mean]                     3920481040, 20104.00
@@ -1038,7 +1038,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:195010  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         196512, 1500.01, 1499.99
+Requests      [total, rate, throughput]         196512, 1500.01, 1499.99
 Duration      [total, attack, wait]             2m11s, 2m11s, 1.535ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.098ms, 1.782ms, 2.292ms, 2.623ms, 7.363ms, 243.033ms
 Bytes In      [total, mean]                     3950677248, 20104.00
@@ -1046,7 +1046,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:196512  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         198011, 1500.01, 1499.99
+Requests      [total, rate, throughput]         198011, 1500.01, 1499.99
 Duration      [total, attack, wait]             2m12s, 2m12s, 1.902ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.095ms, 1.782ms, 2.291ms, 2.62ms, 7.301ms, 243.033ms
 Bytes In      [total, mean]                     3980813144, 20104.00
@@ -1054,7 +1054,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:198011  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         199511, 1500.01, 1499.99
+Requests      [total, rate, throughput]         199511, 1500.01, 1499.99
 Duration      [total, attack, wait]             2m13s, 2m13s, 1.713ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.094ms, 1.782ms, 2.291ms, 2.617ms, 7.238ms, 243.033ms
 Bytes In      [total, mean]                     4010969144, 20104.00
@@ -1062,7 +1062,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:199511  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         201011, 1500.01, 1499.99
+Requests      [total, rate, throughput]         201011, 1500.01, 1499.99
 Duration      [total, attack, wait]             2m14s, 2m14s, 1.629ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.092ms, 1.783ms, 2.291ms, 2.616ms, 7.194ms, 243.033ms
 Bytes In      [total, mean]                     4041125144, 20104.00
@@ -1070,7 +1070,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:201011  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         202511, 1500.01, 1499.99
+Requests      [total, rate, throughput]         202511, 1500.01, 1499.99
 Duration      [total, attack, wait]             2m15s, 2m15s, 1.825ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.091ms, 1.783ms, 2.291ms, 2.616ms, 7.132ms, 243.033ms
 Bytes In      [total, mean]                     4071281144, 20104.00
@@ -1078,7 +1078,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:202511  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         204011, 1500.01, 1499.99
+Requests      [total, rate, throughput]         204011, 1500.01, 1499.99
 Duration      [total, attack, wait]             2m16s, 2m16s, 1.569ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.089ms, 1.783ms, 2.29ms, 2.613ms, 7.094ms, 243.033ms
 Bytes In      [total, mean]                     4101437144, 20104.00
@@ -1086,7 +1086,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:204011  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         205511, 1500.01, 1499.99
+Requests      [total, rate, throughput]         205511, 1500.01, 1499.99
 Duration      [total, attack, wait]             2m17s, 2m17s, 1.805ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.088ms, 1.783ms, 2.29ms, 2.611ms, 7.06ms, 243.033ms
 Bytes In      [total, mean]                     4131593144, 20104.00
@@ -1094,7 +1094,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:205511  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         207011, 1500.01, 1499.99
+Requests      [total, rate, throughput]         207011, 1500.01, 1499.99
 Duration      [total, attack, wait]             2m18s, 2m18s, 1.847ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.085ms, 1.782ms, 2.289ms, 2.608ms, 7.026ms, 243.033ms
 Bytes In      [total, mean]                     4161749144, 20104.00
@@ -1102,7 +1102,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:207011  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         208509, 1500.01, 1499.99
+Requests      [total, rate, throughput]         208509, 1500.01, 1499.99
 Duration      [total, attack, wait]             2m19s, 2m19s, 1.651ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.083ms, 1.782ms, 2.288ms, 2.604ms, 6.992ms, 243.033ms
 Bytes In      [total, mean]                     4191864936, 20104.00
@@ -1110,7 +1110,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:208509  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         210011, 1500.01, 1500.00
+Requests      [total, rate, throughput]         210011, 1500.01, 1500.00
 Duration      [total, attack, wait]             2m20s, 2m20s, 1.662ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.081ms, 1.782ms, 2.287ms, 2.602ms, 6.957ms, 243.033ms
 Bytes In      [total, mean]                     4222061144, 20104.00
@@ -1118,7 +1118,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:210011  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         211511, 1500.01, 1499.99
+Requests      [total, rate, throughput]         211511, 1500.01, 1499.99
 Duration      [total, attack, wait]             2m21s, 2m21s, 1.82ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.08ms, 1.782ms, 2.287ms, 2.601ms, 6.923ms, 243.033ms
 Bytes In      [total, mean]                     4252217144, 20104.00
@@ -1126,7 +1126,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:211511  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         213011, 1500.01, 1499.99
+Requests      [total, rate, throughput]         213011, 1500.01, 1499.99
 Duration      [total, attack, wait]             2m22s, 2m22s, 1.704ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.078ms, 1.782ms, 2.286ms, 2.598ms, 6.889ms, 243.033ms
 Bytes In      [total, mean]                     4282373144, 20104.00
@@ -1134,7 +1134,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:213011  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         214511, 1500.01, 1499.99
+Requests      [total, rate, throughput]         214511, 1500.01, 1499.99
 Duration      [total, attack, wait]             2m23s, 2m23s, 1.785ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.077ms, 1.782ms, 2.286ms, 2.596ms, 6.855ms, 243.033ms
 Bytes In      [total, mean]                     4312529144, 20104.00
@@ -1142,7 +1142,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:214511  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         216011, 1500.01, 1499.99
+Requests      [total, rate, throughput]         216011, 1500.01, 1499.99
 Duration      [total, attack, wait]             2m24s, 2m24s, 1.839ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.076ms, 1.783ms, 2.287ms, 2.594ms, 6.821ms, 243.033ms
 Bytes In      [total, mean]                     4342685144, 20104.00
@@ -1150,7 +1150,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:216011  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         217511, 1500.01, 1499.99
+Requests      [total, rate, throughput]         217511, 1500.01, 1499.99
 Duration      [total, attack, wait]             2m25s, 2m25s, 1.783ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.074ms, 1.783ms, 2.286ms, 2.592ms, 6.787ms, 243.033ms
 Bytes In      [total, mean]                     4372841144, 20104.00
@@ -1158,7 +1158,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:217511  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         219010, 1500.01, 1499.99
+Requests      [total, rate, throughput]         219010, 1500.01, 1499.99
 Duration      [total, attack, wait]             2m26s, 2m26s, 1.682ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.073ms, 1.784ms, 2.285ms, 2.59ms, 6.752ms, 243.033ms
 Bytes In      [total, mean]                     4402977040, 20104.00
@@ -1166,7 +1166,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:219010  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         220511, 1500.01, 1499.99
+Requests      [total, rate, throughput]         220511, 1500.01, 1499.99
 Duration      [total, attack, wait]             2m27s, 2m27s, 1.948ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.072ms, 1.785ms, 2.285ms, 2.588ms, 6.718ms, 243.033ms
 Bytes In      [total, mean]                     4433153144, 20104.00
@@ -1174,7 +1174,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:220511  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         222011, 1500.01, 1499.99
+Requests      [total, rate, throughput]         222011, 1500.01, 1499.99
 Duration      [total, attack, wait]             2m28s, 2m28s, 1.894ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.071ms, 1.786ms, 2.285ms, 2.587ms, 6.684ms, 243.033ms
 Bytes In      [total, mean]                     4463309144, 20104.00
@@ -1182,7 +1182,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:222011  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         223510, 1500.01, 1499.99
+Requests      [total, rate, throughput]         223510, 1500.01, 1499.99
 Duration      [total, attack, wait]             2m29s, 2m29s, 1.617ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.07ms, 1.786ms, 2.284ms, 2.584ms, 6.65ms, 243.033ms
 Bytes In      [total, mean]                     4493445040, 20104.00
@@ -1190,7 +1190,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:223510  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         225009, 1499.99, 1499.97
+Requests      [total, rate, throughput]         225009, 1499.99, 1499.97
 Duration      [total, attack, wait]             2m30s, 2m30s, 1.553ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.068ms, 1.785ms, 2.283ms, 2.582ms, 6.616ms, 243.033ms
 Bytes In      [total, mean]                     4523580936, 20104.00
@@ -1198,7 +1198,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:225009  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         226510, 1500.01, 1499.98
+Requests      [total, rate, throughput]         226510, 1500.01, 1499.98
 Duration      [total, attack, wait]             2m31s, 2m31s, 2.527ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.067ms, 1.786ms, 2.282ms, 2.579ms, 6.586ms, 243.033ms
 Bytes In      [total, mean]                     4553757040, 20104.00
@@ -1206,7 +1206,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:226510  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         228009, 1500.01, 1499.98
+Requests      [total, rate, throughput]         228009, 1500.01, 1499.98
 Duration      [total, attack, wait]             2m32s, 2m32s, 3.148ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.096ms, 1.787ms, 2.289ms, 2.597ms, 7.037ms, 243.033ms
 Bytes In      [total, mean]                     4583892936, 20104.00
@@ -1214,7 +1214,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:228009  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         229451, 1499.81, 1499.63
+Requests      [total, rate, throughput]         229451, 1499.81, 1499.63
 Duration      [total, attack, wait]             2m33s, 2m33s, 18.516ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.16ms, 1.788ms, 2.298ms, 2.644ms, 8.884ms, 243.033ms
 Bytes In      [total, mean]                     4612882904, 20104.00
@@ -1222,7 +1222,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:229451  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         231005, 1500.00, 1499.94
+Requests      [total, rate, throughput]         231005, 1500.00, 1499.94
 Duration      [total, attack, wait]             2m34s, 2m34s, 6.222ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.456ms, 1.791ms, 2.32ms, 2.752ms, 14.643ms, 323.98ms
 Bytes In      [total, mean]                     4644124520, 20104.00
@@ -1230,7 +1230,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:231005  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         232509, 1500.01, 1499.98
+Requests      [total, rate, throughput]         232509, 1500.01, 1499.98
 Duration      [total, attack, wait]             2m35s, 2m35s, 2.223ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.484ms, 1.793ms, 2.339ms, 2.842ms, 15.698ms, 323.98ms
 Bytes In      [total, mean]                     4674360936, 20104.00
@@ -1238,7 +1238,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:232509  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         232535, 1500.01, 1499.98
+Requests      [total, rate, throughput]         232535, 1500.01, 1499.98
 Duration      [total, attack, wait]             2m35s, 2m35s, 3.893ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.484ms, 1.793ms, 2.339ms, 2.843ms, 15.696ms, 323.98ms
 Bytes In      [total, mean]                     4674883640, 20104.00
@@ -1246,7 +1246,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:232535  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         235511, 1500.01, 1499.98
+Requests      [total, rate, throughput]         235511, 1500.01, 1499.98
 Duration      [total, attack, wait]             2m37s, 2m37s, 2.285ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.489ms, 1.796ms, 2.354ms, 2.891ms, 15.941ms, 323.98ms
 Bytes In      [total, mean]                     4734713144, 20104.00
@@ -1254,7 +1254,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:235511  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         237010, 1500.01, 1499.99
+Requests      [total, rate, throughput]         237010, 1500.01, 1499.99
 Duration      [total, attack, wait]             2m38s, 2m38s, 1.89ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.487ms, 1.797ms, 2.357ms, 2.901ms, 15.826ms, 323.98ms
 Bytes In      [total, mean]                     4764849040, 20104.00
@@ -1262,7 +1262,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:237010  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         238507, 1500.00, 1499.97
+Requests      [total, rate, throughput]         238507, 1500.00, 1499.97
 Duration      [total, attack, wait]             2m39s, 2m39s, 2.78ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.485ms, 1.798ms, 2.361ms, 2.909ms, 15.711ms, 323.98ms
 Bytes In      [total, mean]                     4794944728, 20104.00
@@ -1270,7 +1270,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:238507  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         240011, 1500.01, 1500.00
+Requests      [total, rate, throughput]         240011, 1500.01, 1500.00
 Duration      [total, attack, wait]             2m40s, 2m40s, 1.688ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.483ms, 1.799ms, 2.364ms, 2.919ms, 15.595ms, 323.98ms
 Bytes In      [total, mean]                     4825181144, 20104.00
@@ -1278,7 +1278,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:240011  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         241511, 1500.01, 1499.99
+Requests      [total, rate, throughput]         241511, 1500.01, 1499.99
 Duration      [total, attack, wait]             2m41s, 2m41s, 2.046ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.481ms, 1.8ms, 2.367ms, 2.931ms, 15.48ms, 323.98ms
 Bytes In      [total, mean]                     4855337144, 20104.00
@@ -1286,7 +1286,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:241511  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         243011, 1500.01, 1499.99
+Requests      [total, rate, throughput]         243011, 1500.01, 1499.99
 Duration      [total, attack, wait]             2m42s, 2m42s, 1.856ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.478ms, 1.8ms, 2.369ms, 2.934ms, 15.365ms, 323.98ms
 Bytes In      [total, mean]                     4885493144, 20104.00
@@ -1294,7 +1294,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:243011  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         244511, 1500.01, 1500.00
+Requests      [total, rate, throughput]         244511, 1500.01, 1500.00
 Duration      [total, attack, wait]             2m43s, 2m43s, 1.626ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.476ms, 1.801ms, 2.371ms, 2.94ms, 15.25ms, 323.98ms
 Bytes In      [total, mean]                     4915649144, 20104.00
@@ -1302,7 +1302,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:244511  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         245849, 1500.00, 1499.99
+Requests      [total, rate, throughput]         245849, 1500.00, 1499.99
 Duration      [total, attack, wait]             2m44s, 2m44s, 1.927ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.474ms, 1.802ms, 2.373ms, 2.945ms, 15.147ms, 323.98ms
 Bytes In      [total, mean]                     4942548296, 20104.00
@@ -1310,7 +1310,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:245849  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         247511, 1500.01, 1499.97
+Requests      [total, rate, throughput]         247511, 1500.01, 1499.97
 Duration      [total, attack, wait]             2m45s, 2m45s, 4.173ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.474ms, 1.802ms, 2.379ms, 2.957ms, 15.183ms, 323.98ms
 Bytes In      [total, mean]                     4975961144, 20104.00
@@ -1318,7 +1318,7 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:247511  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         249010, 1500.01, 1499.99
+Requests      [total, rate, throughput]         249010, 1500.01, 1499.99
 Duration      [total, attack, wait]             2m46s, 2m46s, 1.708ms
 Latencies     [min, mean, 50, 90, 95, 99, max]  1.309ms, 2.472ms, 1.803ms, 2.383ms, 2.964ms, 15.068ms, 323.98ms
 Bytes In      [total, mean]                     5006097040, 20104.00
@@ -1326,6 +1326,6 @@ Bytes Out     [total, mean]                     0, 0.00
 Success       [ratio]                           100.00%
 Status Codes  [code:count]                      200:249010  
 Error Set:
-[2J[0;0HRequests      [total, rate, throughput]         250511, 1500.01, 1500.00
+Requests      [total, rate, throughput]         250511, 1500.01, 1500.00
 Duration      [total, attack, wait]             2m47s, 2m47s, 1.731ms
 Latenci

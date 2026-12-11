@@ -8,7 +8,7 @@ $ echo "GET http://resto-alb-public-392292655.us-east-1.elb.amazonaws.com/" | ve
 1556 vegeta attack -rate=1500/s -duration=300s
 1558 vegeta report -every=1s
 
-# Suivi toutes les 20 s : heure UTC | CPU moyen ASG (CloudWatch) | alarmes | ASG desire/en service | cibles saines | stats vegeta des ~20 dernieres secondes
+# Suivi toutes les 20 s : heure UTC | CPU moyen ASG (CloudWatch) | alarmes | ASG desire/en service | cibles saines | stats vegeta cumulees depuis le debut
 10:47:33 T+0s | CPU   3.6% | high=OK    low=ALARM | ASG 1/1 | ALB healthy=1 | vegeta cumul:  req, debit /s, succes 100.00%, p50 1.647ms, p99 2.891ms, codes 200:9010  
 10:48:04 T+30s | CPU   3.9% | high=OK    low=ALARM | ASG 1/1 | ALB healthy=1 | vegeta cumul:  req, debit /s, succes 100.00%, p50 1.68ms, p99 19.618ms, codes 200:54006  
 10:48:34 T+59s | CPU   3.9% | high=OK    low=ALARM | ASG 1/1 | ALB healthy=1 | vegeta cumul:  req, debit /s, succes 100.00%, p50 1.75ms, p99 9.657ms, codes 200:99010  

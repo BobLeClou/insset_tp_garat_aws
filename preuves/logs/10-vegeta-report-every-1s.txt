@@ -1,0 +1,2400 @@
+Requests      [total, rate, throughput]         1513, 1501.47, 1499.01
+Duration      [total, attack, wait]             1.009s, 1.008s, 1.658ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.47ms, 1.812ms, 1.719ms, 2.061ms, 2.225ms, 2.8ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:1513  
+Error Set:
+Requests      [total, rate, throughput]         3012, 1500.30, 1498.90
+Duration      [total, attack, wait]             2.009s, 2.008s, 1.874ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.47ms, 1.786ms, 1.708ms, 2.039ms, 2.208ms, 2.562ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:3012  
+Error Set:
+Requests      [total, rate, throughput]         4513, 1500.59, 1499.76
+Duration      [total, attack, wait]             3.009s, 3.007s, 1.675ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.47ms, 1.768ms, 1.699ms, 2.018ms, 2.174ms, 2.504ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:4513  
+Error Set:
+Requests      [total, rate, throughput]         6012, 1500.20, 1499.58
+Duration      [total, attack, wait]             4.009s, 4.007s, 1.666ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.456ms, 1.758ms, 1.694ms, 2.003ms, 2.156ms, 2.474ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:6012  
+Error Set:
+Requests      [total, rate, throughput]         7512, 1500.11, 1499.62
+Duration      [total, attack, wait]             5.009s, 5.008s, 1.651ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.757ms, 1.695ms, 1.999ms, 2.155ms, 2.466ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:7512  
+Error Set:
+Requests      [total, rate, throughput]         9013, 1500.25, 1499.84
+Duration      [total, attack, wait]             6.009s, 6.008s, 1.633ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.767ms, 1.699ms, 2.019ms, 2.175ms, 2.515ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:9013  
+Error Set:
+Requests      [total, rate, throughput]         10513, 1500.13, 1499.79
+Duration      [total, attack, wait]             7.01s, 7.008s, 1.56ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.765ms, 1.699ms, 2.023ms, 2.171ms, 2.509ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:10513  
+Error Set:
+Requests      [total, rate, throughput]         12013, 1500.21, 1499.90
+Duration      [total, attack, wait]             8.009s, 8.008s, 1.636ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.762ms, 1.697ms, 2.017ms, 2.166ms, 2.502ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:12013  
+Error Set:
+Requests      [total, rate, throughput]         13513, 1500.13, 1499.86
+Duration      [total, attack, wait]             9.009s, 9.008s, 1.617ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.763ms, 1.698ms, 2.017ms, 2.165ms, 2.495ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:13513  
+Error Set:
+Requests      [total, rate, throughput]         15013, 1500.17, 1499.89
+Duration      [total, attack, wait]             10.009s, 10.008s, 1.838ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.764ms, 1.699ms, 2.018ms, 2.164ms, 2.491ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:15013  
+Error Set:
+Requests      [total, rate, throughput]         16513, 1500.17, 1499.94
+Duration      [total, attack, wait]             11.009s, 11.007s, 1.651ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.763ms, 1.698ms, 2.015ms, 2.162ms, 2.482ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:16513  
+Error Set:
+Requests      [total, rate, throughput]         18012, 1500.14, 1499.93
+Duration      [total, attack, wait]             12.009s, 12.007s, 1.679ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.761ms, 1.697ms, 2.012ms, 2.159ms, 2.477ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:18012  
+Error Set:
+Requests      [total, rate, throughput]         19513, 1500.14, 1499.95
+Duration      [total, attack, wait]             13.009s, 13.007s, 1.667ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.759ms, 1.696ms, 2.006ms, 2.155ms, 2.469ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:19513  
+Error Set:
+Requests      [total, rate, throughput]         21013, 1500.06, 1499.89
+Duration      [total, attack, wait]             14.01s, 14.008s, 1.627ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.758ms, 1.695ms, 2.004ms, 2.153ms, 2.468ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:21013  
+Error Set:
+Requests      [total, rate, throughput]         22513, 1500.10, 1499.93
+Duration      [total, attack, wait]             15.009s, 15.008s, 1.65ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.759ms, 1.696ms, 2.003ms, 2.152ms, 2.466ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:22513  
+Error Set:
+Requests      [total, rate, throughput]         24011, 1500.04, 1499.86
+Duration      [total, attack, wait]             16.009s, 16.007s, 1.909ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.759ms, 1.696ms, 2.002ms, 2.152ms, 2.459ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:24011  
+Error Set:
+Requests      [total, rate, throughput]         25512, 1500.05, 1499.91
+Duration      [total, attack, wait]             17.009s, 17.007s, 1.563ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.758ms, 1.695ms, 2ms, 2.149ms, 2.454ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:25512  
+Error Set:
+Requests      [total, rate, throughput]         27013, 1500.09, 1499.95
+Duration      [total, attack, wait]             18.009s, 18.008s, 1.726ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.757ms, 1.695ms, 2.002ms, 2.151ms, 2.454ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:27013  
+Error Set:
+Requests      [total, rate, throughput]         28512, 1500.10, 1499.92
+Duration      [total, attack, wait]             19.009s, 19.007s, 2.212ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.756ms, 1.694ms, 2.003ms, 2.152ms, 2.456ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:28512  
+Error Set:
+Requests      [total, rate, throughput]         30013, 1500.09, 1499.96
+Duration      [total, attack, wait]             20.009s, 20.007s, 1.768ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.757ms, 1.695ms, 2.006ms, 2.154ms, 2.458ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:30013  
+Error Set:
+Requests      [total, rate, throughput]         31512, 1500.05, 1499.92
+Duration      [total, attack, wait]             21.009s, 21.007s, 1.789ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.757ms, 1.694ms, 2.006ms, 2.156ms, 2.463ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:31512  
+Error Set:
+Requests      [total, rate, throughput]         33013, 1500.07, 1499.95
+Duration      [total, attack, wait]             22.009s, 22.008s, 1.697ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.757ms, 1.695ms, 2.006ms, 2.156ms, 2.461ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:33013  
+Error Set:
+Requests      [total, rate, throughput]         34513, 1500.07, 1499.95
+Duration      [total, attack, wait]             23.009s, 23.008s, 1.887ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.755ms, 1.694ms, 2.004ms, 2.153ms, 2.457ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:34513  
+Error Set:
+Requests      [total, rate, throughput]         36012, 1500.04, 1499.92
+Duration      [total, attack, wait]             24.009s, 24.007s, 1.873ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.754ms, 1.694ms, 2.001ms, 2.15ms, 2.456ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:36012  
+Error Set:
+Requests      [total, rate, throughput]         37512, 1500.03, 1499.94
+Duration      [total, attack, wait]             25.009s, 25.007s, 1.616ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.753ms, 1.694ms, 1.999ms, 2.148ms, 2.452ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:37512  
+Error Set:
+Requests      [total, rate, throughput]         39014, 1500.07, 1499.97
+Duration      [total, attack, wait]             26.01s, 26.008s, 1.61ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.752ms, 1.693ms, 1.997ms, 2.145ms, 2.449ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:39014  
+Error Set:
+Requests      [total, rate, throughput]         40513, 1500.06, 1499.96
+Duration      [total, attack, wait]             27.009s, 27.008s, 1.696ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.753ms, 1.693ms, 1.997ms, 2.146ms, 2.454ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:40513  
+Error Set:
+Requests      [total, rate, throughput]         42012, 1500.03, 1499.94
+Duration      [total, attack, wait]             28.009s, 28.007s, 1.699ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.754ms, 1.694ms, 2ms, 2.148ms, 2.455ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:42012  
+Error Set:
+Requests      [total, rate, throughput]         43513, 1500.06, 1499.98
+Duration      [total, attack, wait]             29.009s, 29.007s, 1.598ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.755ms, 1.694ms, 2.001ms, 2.149ms, 2.455ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:43513  
+Error Set:
+Requests      [total, rate, throughput]         45013, 1500.02, 1499.94
+Duration      [total, attack, wait]             30.01s, 30.008s, 1.657ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.755ms, 1.694ms, 2.002ms, 2.149ms, 2.459ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:45013  
+Error Set:
+Requests      [total, rate, throughput]         46513, 1500.04, 1499.96
+Duration      [total, attack, wait]             31.009s, 31.008s, 1.609ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.754ms, 1.693ms, 2.002ms, 2.149ms, 2.461ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:46513  
+Error Set:
+Requests      [total, rate, throughput]         48013, 1500.03, 1499.96
+Duration      [total, attack, wait]             32.009s, 32.008s, 1.542ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.753ms, 1.692ms, 2.002ms, 2.149ms, 2.46ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:48013  
+Error Set:
+Requests      [total, rate, throughput]         49513, 1500.04, 1499.98
+Duration      [total, attack, wait]             33.009s, 33.008s, 1.484ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.752ms, 1.692ms, 2ms, 2.148ms, 2.458ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:49513  
+Error Set:
+Requests      [total, rate, throughput]         51013, 1500.06, 1499.98
+Duration      [total, attack, wait]             34.009s, 34.007s, 1.692ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.751ms, 1.691ms, 2ms, 2.146ms, 2.457ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:51013  
+Error Set:
+Requests      [total, rate, throughput]         52513, 1500.03, 1499.96
+Duration      [total, attack, wait]             35.01s, 35.008s, 1.633ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.754ms, 1.692ms, 2.006ms, 2.155ms, 2.479ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:52513  
+Error Set:
+Requests      [total, rate, throughput]         54013, 1500.04, 1499.97
+Duration      [total, attack, wait]             36.009s, 36.008s, 1.675ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.754ms, 1.692ms, 2.007ms, 2.156ms, 2.485ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:54013  
+Error Set:
+Requests      [total, rate, throughput]         55510, 1500.02, 1499.91
+Duration      [total, attack, wait]             37.009s, 37.006s, 2.716ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.756ms, 1.693ms, 2.009ms, 2.158ms, 2.488ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:55510  
+Error Set:
+Requests      [total, rate, throughput]         57012, 1500.03, 1499.96
+Duration      [total, attack, wait]             38.009s, 38.007s, 1.698ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.757ms, 1.695ms, 2.01ms, 2.159ms, 2.49ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:57012  
+Error Set:
+Requests      [total, rate, throughput]         58514, 1500.04, 1499.98
+Duration      [total, attack, wait]             39.01s, 39.008s, 1.659ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.758ms, 1.696ms, 2.011ms, 2.158ms, 2.487ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:58514  
+Error Set:
+Requests      [total, rate, throughput]         60013, 1500.03, 1499.96
+Duration      [total, attack, wait]             40.01s, 40.008s, 1.815ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.759ms, 1.696ms, 2.012ms, 2.158ms, 2.486ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:60013  
+Error Set:
+Requests      [total, rate, throughput]         61513, 1500.04, 1499.98
+Duration      [total, attack, wait]             41.009s, 41.008s, 1.63ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.759ms, 1.697ms, 2.012ms, 2.157ms, 2.486ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:61513  
+Error Set:
+Requests      [total, rate, throughput]         63013, 1500.01, 1499.95
+Duration      [total, attack, wait]             42.01s, 42.008s, 1.71ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.76ms, 1.698ms, 2.013ms, 2.157ms, 2.485ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:63013  
+Error Set:
+Requests      [total, rate, throughput]         64513, 1500.04, 1499.98
+Duration      [total, attack, wait]             43.009s, 43.008s, 1.623ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.761ms, 1.698ms, 2.013ms, 2.158ms, 2.484ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:64513  
+Error Set:
+Requests      [total, rate, throughput]         66012, 1500.03, 1499.97
+Duration      [total, attack, wait]             44.009s, 44.007s, 1.745ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.761ms, 1.698ms, 2.013ms, 2.157ms, 2.481ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:66012  
+Error Set:
+Requests      [total, rate, throughput]         67513, 1500.04, 1499.99
+Duration      [total, attack, wait]             45.009s, 45.007s, 1.593ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.76ms, 1.697ms, 2.012ms, 2.156ms, 2.479ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:67513  
+Error Set:
+Requests      [total, rate, throughput]         69013, 1500.04, 1499.99
+Duration      [total, attack, wait]             46.009s, 46.007s, 1.683ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.76ms, 1.697ms, 2.011ms, 2.156ms, 2.479ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:69013  
+Error Set:
+Requests      [total, rate, throughput]         70513, 1500.03, 1499.98
+Duration      [total, attack, wait]             47.009s, 47.008s, 1.65ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.76ms, 1.697ms, 2.011ms, 2.157ms, 2.479ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:70513  
+Error Set:
+Requests      [total, rate, throughput]         72012, 1500.02, 1499.96
+Duration      [total, attack, wait]             48.009s, 48.007s, 1.654ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.76ms, 1.697ms, 2.011ms, 2.157ms, 2.477ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:72012  
+Error Set:
+Requests      [total, rate, throughput]         73513, 1500.04, 1499.99
+Duration      [total, attack, wait]             49.009s, 49.008s, 1.6ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.761ms, 1.697ms, 2.013ms, 2.158ms, 2.478ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:73513  
+Error Set:
+Requests      [total, rate, throughput]         75013, 1500.04, 1499.99
+Duration      [total, attack, wait]             50.009s, 50.007s, 1.736ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.762ms, 1.698ms, 2.015ms, 2.159ms, 2.48ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:75013  
+Error Set:
+Requests      [total, rate, throughput]         76513, 1500.02, 1499.97
+Duration      [total, attack, wait]             51.01s, 51.008s, 1.687ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.763ms, 1.698ms, 2.016ms, 2.161ms, 2.481ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:76513  
+Error Set:
+Requests      [total, rate, throughput]         78012, 1500.02, 1499.97
+Duration      [total, attack, wait]             52.009s, 52.007s, 1.885ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.764ms, 1.699ms, 2.018ms, 2.163ms, 2.482ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:78012  
+Error Set:
+Requests      [total, rate, throughput]         79513, 1500.02, 1499.96
+Duration      [total, attack, wait]             53.01s, 53.008s, 1.937ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.764ms, 1.699ms, 2.019ms, 2.163ms, 2.482ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:79513  
+Error Set:
+Requests      [total, rate, throughput]         81013, 1500.01, 1499.97
+Duration      [total, attack, wait]             54.01s, 54.008s, 1.737ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.764ms, 1.699ms, 2.019ms, 2.164ms, 2.481ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:81013  
+Error Set:
+Requests      [total, rate, throughput]         82513, 1500.02, 1499.97
+Duration      [total, attack, wait]             55.01s, 55.008s, 1.695ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.764ms, 1.699ms, 2.019ms, 2.163ms, 2.481ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:82513  
+Error Set:
+Requests      [total, rate, throughput]         84013, 1500.02, 1499.98
+Duration      [total, attack, wait]             56.009s, 56.008s, 1.582ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.765ms, 1.699ms, 2.019ms, 2.164ms, 2.483ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:84013  
+Error Set:
+Requests      [total, rate, throughput]         85512, 1500.01, 1499.96
+Duration      [total, attack, wait]             57.009s, 57.008s, 1.891ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.765ms, 1.7ms, 2.019ms, 2.164ms, 2.485ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:85512  
+Error Set:
+Requests      [total, rate, throughput]         87013, 1500.02, 1499.98
+Duration      [total, attack, wait]             58.009s, 58.008s, 1.609ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.765ms, 1.7ms, 2.019ms, 2.165ms, 2.487ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:87013  
+Error Set:
+Requests      [total, rate, throughput]         88512, 1500.01, 1499.97
+Duration      [total, attack, wait]             59.009s, 59.007s, 1.679ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.766ms, 1.7ms, 2.02ms, 2.167ms, 2.491ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:88512  
+Error Set:
+Requests      [total, rate, throughput]         90012, 1500.02, 1499.98
+Duration      [total, attack, wait]             1m0s, 1m0s, 1.788ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.766ms, 1.701ms, 2.022ms, 2.168ms, 2.493ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:90012  
+Error Set:
+Requests      [total, rate, throughput]         91513, 1500.03, 1499.99
+Duration      [total, attack, wait]             1m1s, 1m1s, 1.673ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.766ms, 1.701ms, 2.022ms, 2.168ms, 2.494ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:91513  
+Error Set:
+Requests      [total, rate, throughput]         93013, 1500.02, 1499.98
+Duration      [total, attack, wait]             1m2s, 1m2s, 1.654ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.767ms, 1.702ms, 2.024ms, 2.17ms, 2.496ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:93013  
+Error Set:
+Requests      [total, rate, throughput]         94513, 1500.01, 1499.97
+Duration      [total, attack, wait]             1m3s, 1m3s, 1.634ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.768ms, 1.702ms, 2.024ms, 2.17ms, 2.495ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:94513  
+Error Set:
+Requests      [total, rate, throughput]         96012, 1500.01, 1499.97
+Duration      [total, attack, wait]             1m4s, 1m4s, 1.807ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.768ms, 1.702ms, 2.024ms, 2.17ms, 2.493ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:96012  
+Error Set:
+Requests      [total, rate, throughput]         97512, 1500.01, 1499.97
+Duration      [total, attack, wait]             1m5s, 1m5s, 1.585ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.767ms, 1.702ms, 2.024ms, 2.17ms, 2.495ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:97512  
+Error Set:
+Requests      [total, rate, throughput]         99012, 1500.03, 1499.98
+Duration      [total, attack, wait]             1m6s, 1m6s, 2.095ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.767ms, 1.701ms, 2.024ms, 2.17ms, 2.494ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:99012  
+Error Set:
+Requests      [total, rate, throughput]         100513, 1500.03, 1499.99
+Duration      [total, attack, wait]             1m7s, 1m7s, 1.869ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.767ms, 1.702ms, 2.025ms, 2.171ms, 2.495ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:100513  
+Error Set:
+Requests      [total, rate, throughput]         102013, 1500.02, 1499.99
+Duration      [total, attack, wait]             1m8s, 1m8s, 1.569ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.767ms, 1.701ms, 2.024ms, 2.171ms, 2.494ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:102013  
+Error Set:
+Requests      [total, rate, throughput]         103513, 1500.03, 1499.99
+Duration      [total, attack, wait]             1m9s, 1m9s, 1.673ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.433ms, 1.767ms, 1.701ms, 2.024ms, 2.171ms, 2.494ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:103513  
+Error Set:
+Requests      [total, rate, throughput]         105013, 1500.02, 1499.99
+Duration      [total, attack, wait]             1m10s, 1m10s, 1.697ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.407ms, 1.767ms, 1.701ms, 2.024ms, 2.171ms, 2.494ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:105013  
+Error Set:
+Requests      [total, rate, throughput]         106513, 1500.02, 1499.98
+Duration      [total, attack, wait]             1m11s, 1m11s, 1.776ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.38ms, 1.766ms, 1.701ms, 2.024ms, 2.17ms, 2.493ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:106513  
+Error Set:
+Requests      [total, rate, throughput]         108012, 1500.01, 1499.98
+Duration      [total, attack, wait]             1m12s, 1m12s, 1.687ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.38ms, 1.766ms, 1.701ms, 2.023ms, 2.17ms, 2.493ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:108012  
+Error Set:
+Requests      [total, rate, throughput]         109512, 1500.02, 1499.98
+Duration      [total, attack, wait]             1m13s, 1m13s, 1.939ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.38ms, 1.766ms, 1.701ms, 2.023ms, 2.169ms, 2.492ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:109512  
+Error Set:
+Requests      [total, rate, throughput]         111013, 1500.02, 1499.99
+Duration      [total, attack, wait]             1m14s, 1m14s, 1.599ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.38ms, 1.766ms, 1.701ms, 2.023ms, 2.169ms, 2.491ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:111013  
+Error Set:
+Requests      [total, rate, throughput]         112512, 1500.02, 1499.98
+Duration      [total, attack, wait]             1m15s, 1m15s, 2.305ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.38ms, 1.766ms, 1.701ms, 2.023ms, 2.169ms, 2.49ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:112512  
+Error Set:
+Requests      [total, rate, throughput]         114013, 1500.02, 1499.99
+Duration      [total, attack, wait]             1m16s, 1m16s, 1.632ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.38ms, 1.765ms, 1.701ms, 2.022ms, 2.168ms, 2.489ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:114013  
+Error Set:
+Requests      [total, rate, throughput]         115513, 1500.03, 1499.99
+Duration      [total, attack, wait]             1m17s, 1m17s, 1.746ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.38ms, 1.765ms, 1.701ms, 2.022ms, 2.168ms, 2.489ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:115513  
+Error Set:
+Requests      [total, rate, throughput]         117014, 1500.02, 1500.00
+Duration      [total, attack, wait]             1m18s, 1m18s, 1.439ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.37ms, 1.765ms, 1.701ms, 2.021ms, 2.167ms, 2.488ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:117014  
+Error Set:
+Requests      [total, rate, throughput]         118513, 1500.01, 1499.98
+Duration      [total, attack, wait]             1m19s, 1m19s, 1.528ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.358ms, 1.765ms, 1.7ms, 2.021ms, 2.168ms, 2.488ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:118513  
+Error Set:
+Requests      [total, rate, throughput]         120014, 1500.02, 1499.99
+Duration      [total, attack, wait]             1m20s, 1m20s, 1.619ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.358ms, 1.764ms, 1.7ms, 2.02ms, 2.167ms, 2.487ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:120014  
+Error Set:
+Requests      [total, rate, throughput]         121512, 1500.01, 1499.98
+Duration      [total, attack, wait]             1m21s, 1m21s, 1.693ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.358ms, 1.763ms, 1.7ms, 2.02ms, 2.166ms, 2.487ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:121512  
+Error Set:
+Requests      [total, rate, throughput]         123012, 1500.01, 1499.98
+Duration      [total, attack, wait]             1m22s, 1m22s, 1.625ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.358ms, 1.763ms, 1.7ms, 2.019ms, 2.166ms, 2.486ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:123012  
+Error Set:
+Requests      [total, rate, throughput]         124514, 1500.02, 1499.99
+Duration      [total, attack, wait]             1m23s, 1m23s, 1.709ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.358ms, 1.763ms, 1.7ms, 2.019ms, 2.165ms, 2.485ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:124514  
+Error Set:
+Requests      [total, rate, throughput]         126013, 1500.02, 1499.99
+Duration      [total, attack, wait]             1m24s, 1m24s, 1.531ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.358ms, 1.764ms, 1.7ms, 2.019ms, 2.165ms, 2.486ms, 9.044ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:126013  
+Error Set:
+Requests      [total, rate, throughput]         127513, 1500.01, 1499.98
+Duration      [total, attack, wait]             1m25s, 1m25s, 1.685ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.358ms, 1.763ms, 1.7ms, 2.018ms, 2.164ms, 2.484ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:127513  
+Error Set:
+Requests      [total, rate, throughput]         129012, 1500.01, 1499.98
+Duration      [total, attack, wait]             1m26s, 1m26s, 1.669ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.358ms, 1.763ms, 1.7ms, 2.017ms, 2.164ms, 2.485ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:129012  
+Error Set:
+Requests      [total, rate, throughput]         130512, 1500.01, 1499.98
+Duration      [total, attack, wait]             1m27s, 1m27s, 1.653ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.358ms, 1.762ms, 1.699ms, 2.016ms, 2.162ms, 2.483ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:130512  
+Error Set:
+Requests      [total, rate, throughput]         132013, 1500.02, 1499.99
+Duration      [total, attack, wait]             1m28s, 1m28s, 1.695ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.358ms, 1.762ms, 1.699ms, 2.016ms, 2.162ms, 2.484ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:132013  
+Error Set:
+Requests      [total, rate, throughput]         133512, 1500.01, 1499.98
+Duration      [total, attack, wait]             1m29s, 1m29s, 1.869ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.762ms, 1.699ms, 2.015ms, 2.162ms, 2.483ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:133512  
+Error Set:
+Requests      [total, rate, throughput]         135014, 1500.02, 1499.99
+Duration      [total, attack, wait]             1m30s, 1m30s, 1.594ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.761ms, 1.699ms, 2.014ms, 2.161ms, 2.482ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:135014  
+Error Set:
+Requests      [total, rate, throughput]         136513, 1500.02, 1499.99
+Duration      [total, attack, wait]             1m31s, 1m31s, 1.54ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.76ms, 1.699ms, 2.014ms, 2.16ms, 2.481ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:136513  
+Error Set:
+Requests      [total, rate, throughput]         138013, 1500.02, 1499.99
+Duration      [total, attack, wait]             1m32s, 1m32s, 1.543ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.76ms, 1.699ms, 2.013ms, 2.16ms, 2.481ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:138013  
+Error Set:
+Requests      [total, rate, throughput]         139513, 1500.02, 1499.99
+Duration      [total, attack, wait]             1m33s, 1m33s, 1.605ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.76ms, 1.698ms, 2.013ms, 2.16ms, 2.48ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:139513  
+Error Set:
+Requests      [total, rate, throughput]         141013, 1500.01, 1499.99
+Duration      [total, attack, wait]             1m34s, 1m34s, 1.729ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.759ms, 1.698ms, 2.012ms, 2.159ms, 2.479ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:141013  
+Error Set:
+Requests      [total, rate, throughput]         142513, 1500.02, 1499.99
+Duration      [total, attack, wait]             1m35s, 1m35s, 1.698ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.759ms, 1.698ms, 2.011ms, 2.158ms, 2.478ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:142513  
+Error Set:
+Requests      [total, rate, throughput]         144012, 1500.01, 1499.99
+Duration      [total, attack, wait]             1m36s, 1m36s, 1.667ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.759ms, 1.698ms, 2.011ms, 2.158ms, 2.478ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:144012  
+Error Set:
+Requests      [total, rate, throughput]         145513, 1500.01, 1499.99
+Duration      [total, attack, wait]             1m37s, 1m37s, 1.693ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.759ms, 1.698ms, 2.011ms, 2.158ms, 2.478ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:145513  
+Error Set:
+Requests      [total, rate, throughput]         147013, 1500.01, 1499.99
+Duration      [total, attack, wait]             1m38s, 1m38s, 1.653ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.759ms, 1.698ms, 2.009ms, 2.156ms, 2.477ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:147013  
+Error Set:
+Requests      [total, rate, throughput]         148513, 1500.02, 1499.99
+Duration      [total, attack, wait]             1m39s, 1m39s, 1.685ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.759ms, 1.698ms, 2.009ms, 2.156ms, 2.476ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:148513  
+Error Set:
+Requests      [total, rate, throughput]         150013, 1500.01, 1499.99
+Duration      [total, attack, wait]             1m40s, 1m40s, 1.66ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.758ms, 1.698ms, 2.008ms, 2.155ms, 2.475ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:150013  
+Error Set:
+Requests      [total, rate, throughput]         151512, 1500.01, 1499.98
+Duration      [total, attack, wait]             1m41s, 1m41s, 1.825ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.758ms, 1.698ms, 2.008ms, 2.154ms, 2.474ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:151512  
+Error Set:
+Requests      [total, rate, throughput]         153013, 1500.02, 1499.99
+Duration      [total, attack, wait]             1m42s, 1m42s, 1.848ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.758ms, 1.697ms, 2.007ms, 2.154ms, 2.473ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:153013  
+Error Set:
+Requests      [total, rate, throughput]         154513, 1500.01, 1499.99
+Duration      [total, attack, wait]             1m43s, 1m43s, 1.813ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.758ms, 1.697ms, 2.007ms, 2.153ms, 2.472ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:154513  
+Error Set:
+Requests      [total, rate, throughput]         156013, 1500.01, 1499.98
+Duration      [total, attack, wait]             1m44s, 1m44s, 1.744ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.758ms, 1.697ms, 2.006ms, 2.153ms, 2.471ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:156013  
+Error Set:
+Requests      [total, rate, throughput]         157512, 1500.01, 1499.99
+Duration      [total, attack, wait]             1m45s, 1m45s, 1.588ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.757ms, 1.697ms, 2.006ms, 2.152ms, 2.469ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:157512  
+Error Set:
+Requests      [total, rate, throughput]         159012, 1500.01, 1499.98
+Duration      [total, attack, wait]             1m46s, 1m46s, 1.757ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.758ms, 1.697ms, 2.006ms, 2.152ms, 2.47ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:159012  
+Error Set:
+Requests      [total, rate, throughput]         160512, 1500.02, 1499.99
+Duration      [total, attack, wait]             1m47s, 1m47s, 2.091ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.758ms, 1.697ms, 2.006ms, 2.152ms, 2.47ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:160512  
+Error Set:
+Requests      [total, rate, throughput]         162013, 1500.01, 1499.99
+Duration      [total, attack, wait]             1m48s, 1m48s, 1.656ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.758ms, 1.697ms, 2.006ms, 2.151ms, 2.469ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:162013  
+Error Set:
+Requests      [total, rate, throughput]         163513, 1500.01, 1499.99
+Duration      [total, attack, wait]             1m49s, 1m49s, 1.681ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.758ms, 1.697ms, 2.005ms, 2.151ms, 2.468ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:163513  
+Error Set:
+Requests      [total, rate, throughput]         165013, 1500.02, 1500.00
+Duration      [total, attack, wait]             1m50s, 1m50s, 1.622ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.758ms, 1.697ms, 2.005ms, 2.151ms, 2.468ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:165013  
+Error Set:
+Requests      [total, rate, throughput]         166513, 1500.02, 1499.99
+Duration      [total, attack, wait]             1m51s, 1m51s, 1.654ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.758ms, 1.697ms, 2.006ms, 2.151ms, 2.467ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:166513  
+Error Set:
+Requests      [total, rate, throughput]         168013, 1500.02, 1499.99
+Duration      [total, attack, wait]             1m52s, 1m52s, 1.619ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.758ms, 1.697ms, 2.006ms, 2.151ms, 2.468ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:168013  
+Error Set:
+Requests      [total, rate, throughput]         169513, 1500.01, 1499.99
+Duration      [total, attack, wait]             1m53s, 1m53s, 1.633ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.759ms, 1.698ms, 2.007ms, 2.152ms, 2.468ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:169513  
+Error Set:
+Requests      [total, rate, throughput]         171014, 1500.01, 1499.98
+Duration      [total, attack, wait]             1m54s, 1m54s, 1.927ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.759ms, 1.698ms, 2.007ms, 2.151ms, 2.468ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:171014  
+Error Set:
+Requests      [total, rate, throughput]         172514, 1500.01, 1499.99
+Duration      [total, attack, wait]             1m55s, 1m55s, 1.677ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.759ms, 1.699ms, 2.008ms, 2.152ms, 2.469ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:172514  
+Error Set:
+Requests      [total, rate, throughput]         174013, 1500.02, 1499.99
+Duration      [total, attack, wait]             1m56s, 1m56s, 1.772ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.759ms, 1.698ms, 2.007ms, 2.152ms, 2.469ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:174013  
+Error Set:
+Requests      [total, rate, throughput]         175513, 1500.02, 1499.99
+Duration      [total, attack, wait]             1m57s, 1m57s, 1.925ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.76ms, 1.699ms, 2.009ms, 2.154ms, 2.477ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:175513  
+Error Set:
+Requests      [total, rate, throughput]         177013, 1500.02, 1499.99
+Duration      [total, attack, wait]             1m58s, 1m58s, 1.619ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.76ms, 1.699ms, 2.01ms, 2.155ms, 2.478ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:177013  
+Error Set:
+Requests      [total, rate, throughput]         178513, 1500.01, 1499.99
+Duration      [total, attack, wait]             1m59s, 1m59s, 1.683ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.761ms, 1.699ms, 2.01ms, 2.155ms, 2.478ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:178513  
+Error Set:
+Requests      [total, rate, throughput]         180013, 1500.01, 1499.99
+Duration      [total, attack, wait]             2m0s, 2m0s, 1.696ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.761ms, 1.7ms, 2.01ms, 2.156ms, 2.477ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:180013  
+Error Set:
+Requests      [total, rate, throughput]         181512, 1500.01, 1499.99
+Duration      [total, attack, wait]             2m1s, 2m1s, 1.665ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.761ms, 1.7ms, 2.011ms, 2.156ms, 2.478ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:181512  
+Error Set:
+Requests      [total, rate, throughput]         183013, 1500.02, 1500.00
+Duration      [total, attack, wait]             2m2s, 2m2s, 1.697ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.761ms, 1.7ms, 2.011ms, 2.156ms, 2.479ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:183013  
+Error Set:
+Requests      [total, rate, throughput]         184513, 1500.01, 1499.99
+Duration      [total, attack, wait]             2m3s, 2m3s, 1.733ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.761ms, 1.7ms, 2.011ms, 2.156ms, 2.479ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:184513  
+Error Set:
+Requests      [total, rate, throughput]         186013, 1500.02, 1500.00
+Duration      [total, attack, wait]             2m4s, 2m4s, 1.632ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.761ms, 1.7ms, 2.01ms, 2.155ms, 2.478ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:186013  
+Error Set:
+Requests      [total, rate, throughput]         187514, 1500.01, 1499.99
+Duration      [total, attack, wait]             2m5s, 2m5s, 1.661ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.761ms, 1.7ms, 2.01ms, 2.155ms, 2.478ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:187514  
+Error Set:
+Requests      [total, rate, throughput]         189013, 1500.01, 1499.99
+Duration      [total, attack, wait]             2m6s, 2m6s, 1.664ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.761ms, 1.7ms, 2.01ms, 2.155ms, 2.478ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:189013  
+Error Set:
+Requests      [total, rate, throughput]         190512, 1500.01, 1499.99
+Duration      [total, attack, wait]             2m7s, 2m7s, 1.691ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.761ms, 1.7ms, 2.011ms, 2.155ms, 2.478ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:190512  
+Error Set:
+Requests      [total, rate, throughput]         192013, 1500.01, 1499.99
+Duration      [total, attack, wait]             2m8s, 2m8s, 1.602ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.761ms, 1.7ms, 2.011ms, 2.156ms, 2.479ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:192013  
+Error Set:
+Requests      [total, rate, throughput]         193513, 1500.02, 1499.99
+Duration      [total, attack, wait]             2m9s, 2m9s, 1.793ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.761ms, 1.7ms, 2.012ms, 2.156ms, 2.479ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:193513  
+Error Set:
+Requests      [total, rate, throughput]         195013, 1500.01, 1499.99
+Duration      [total, attack, wait]             2m10s, 2m10s, 1.605ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.761ms, 1.7ms, 2.012ms, 2.156ms, 2.479ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:195013  
+Error Set:
+Requests      [total, rate, throughput]         196513, 1500.01, 1500.00
+Duration      [total, attack, wait]             2m11s, 2m11s, 1.582ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.762ms, 1.7ms, 2.012ms, 2.157ms, 2.48ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:196513  
+Error Set:
+Requests      [total, rate, throughput]         198013, 1500.02, 1500.00
+Duration      [total, attack, wait]             2m12s, 2m12s, 1.601ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.762ms, 1.7ms, 2.012ms, 2.157ms, 2.48ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:198013  
+Error Set:
+Requests      [total, rate, throughput]         199512, 1500.01, 1499.99
+Duration      [total, attack, wait]             2m13s, 2m13s, 1.708ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.762ms, 1.7ms, 2.013ms, 2.157ms, 2.48ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:199512  
+Error Set:
+Requests      [total, rate, throughput]         201013, 1500.01, 1499.99
+Duration      [total, attack, wait]             2m14s, 2m14s, 1.689ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.762ms, 1.7ms, 2.013ms, 2.157ms, 2.479ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:201013  
+Error Set:
+Requests      [total, rate, throughput]         202513, 1500.01, 1499.99
+Duration      [total, attack, wait]             2m15s, 2m15s, 1.599ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.762ms, 1.7ms, 2.013ms, 2.156ms, 2.479ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:202513  
+Error Set:
+Requests      [total, rate, throughput]         204013, 1500.01, 1499.99
+Duration      [total, attack, wait]             2m16s, 2m16s, 1.628ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.762ms, 1.7ms, 2.013ms, 2.156ms, 2.48ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:204013  
+Error Set:
+Requests      [total, rate, throughput]         205513, 1500.01, 1499.99
+Duration      [total, attack, wait]             2m17s, 2m17s, 1.634ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.761ms, 1.7ms, 2.013ms, 2.156ms, 2.48ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:205513  
+Error Set:
+Requests      [total, rate, throughput]         207014, 1500.01, 1499.99
+Duration      [total, attack, wait]             2m18s, 2m18s, 1.675ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.762ms, 1.7ms, 2.013ms, 2.156ms, 2.481ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:207014  
+Error Set:
+Requests      [total, rate, throughput]         208513, 1500.01, 1499.98
+Duration      [total, attack, wait]             2m19s, 2m19s, 2.367ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.761ms, 1.7ms, 2.013ms, 2.156ms, 2.481ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:208513  
+Error Set:
+Requests      [total, rate, throughput]         210013, 1500.01, 1500.00
+Duration      [total, attack, wait]             2m20s, 2m20s, 1.66ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.761ms, 1.7ms, 2.012ms, 2.156ms, 2.481ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:210013  
+Error Set:
+Requests      [total, rate, throughput]         211513, 1500.01, 1499.99
+Duration      [total, attack, wait]             2m21s, 2m21s, 1.634ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.762ms, 1.7ms, 2.012ms, 2.156ms, 2.481ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:211513  
+Error Set:
+Requests      [total, rate, throughput]         213013, 1500.01, 1499.99
+Duration      [total, attack, wait]             2m22s, 2m22s, 1.815ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.762ms, 1.7ms, 2.012ms, 2.156ms, 2.48ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:213013  
+Error Set:
+Requests      [total, rate, throughput]         214513, 1500.01, 1499.99
+Duration      [total, attack, wait]             2m23s, 2m23s, 1.664ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.762ms, 1.7ms, 2.012ms, 2.156ms, 2.48ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:214513  
+Error Set:
+Requests      [total, rate, throughput]         216013, 1500.01, 1500.00
+Duration      [total, attack, wait]             2m24s, 2m24s, 1.659ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.761ms, 1.7ms, 2.012ms, 2.156ms, 2.479ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:216013  
+Error Set:
+Requests      [total, rate, throughput]         217513, 1500.01, 1499.99
+Duration      [total, attack, wait]             2m25s, 2m25s, 1.873ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.761ms, 1.7ms, 2.012ms, 2.156ms, 2.479ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:217513  
+Error Set:
+Requests      [total, rate, throughput]         219013, 1500.01, 1499.99
+Duration      [total, attack, wait]             2m26s, 2m26s, 1.617ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.762ms, 1.7ms, 2.012ms, 2.156ms, 2.482ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:219013  
+Error Set:
+Requests      [total, rate, throughput]         220513, 1500.01, 1499.99
+Duration      [total, attack, wait]             2m27s, 2m27s, 1.693ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.762ms, 1.7ms, 2.012ms, 2.156ms, 2.481ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:220513  
+Error Set:
+Requests      [total, rate, throughput]         222013, 1500.01, 1499.99
+Duration      [total, attack, wait]             2m28s, 2m28s, 1.629ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.761ms, 1.7ms, 2.012ms, 2.156ms, 2.481ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:222013  
+Error Set:
+Requests      [total, rate, throughput]         223513, 1500.01, 1500.00
+Duration      [total, attack, wait]             2m29s, 2m29s, 1.674ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.761ms, 1.7ms, 2.011ms, 2.155ms, 2.48ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:223513  
+Error Set:
+Requests      [total, rate, throughput]         225013, 1500.01, 1499.99
+Duration      [total, attack, wait]             2m30s, 2m30s, 1.606ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.761ms, 1.7ms, 2.012ms, 2.156ms, 2.48ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:225013  
+Error Set:
+Requests      [total, rate, throughput]         226511, 1500.01, 1499.98
+Duration      [total, attack, wait]             2m31s, 2m31s, 2.879ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.761ms, 1.7ms, 2.011ms, 2.156ms, 2.48ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:226511  
+Error Set:
+Requests      [total, rate, throughput]         228013, 1500.01, 1499.99
+Duration      [total, attack, wait]             2m32s, 2m32s, 1.697ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.762ms, 1.7ms, 2.012ms, 2.156ms, 2.483ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:228013  
+Error Set:
+Requests      [total, rate, throughput]         229513, 1500.01, 1500.00
+Duration      [total, attack, wait]             2m33s, 2m33s, 1.671ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.762ms, 1.7ms, 2.012ms, 2.156ms, 2.483ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:229513  
+Error Set:
+Requests      [total, rate, throughput]         231013, 1500.01, 1500.00
+Duration      [total, attack, wait]             2m34s, 2m34s, 1.729ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.762ms, 1.7ms, 2.012ms, 2.156ms, 2.482ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:231013  
+Error Set:
+Requests      [total, rate, throughput]         232513, 1500.01, 1500.00
+Duration      [total, attack, wait]             2m35s, 2m35s, 1.725ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.761ms, 1.7ms, 2.011ms, 2.155ms, 2.481ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:232513  
+Error Set:
+Requests      [total, rate, throughput]         234013, 1500.01, 1499.99
+Duration      [total, attack, wait]             2m36s, 2m36s, 2.02ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.761ms, 1.7ms, 2.011ms, 2.155ms, 2.481ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:234013  
+Error Set:
+Requests      [total, rate, throughput]         235514, 1500.01, 1500.00
+Duration      [total, attack, wait]             2m37s, 2m37s, 1.698ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.761ms, 1.7ms, 2.011ms, 2.155ms, 2.482ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:235514  
+Error Set:
+Requests      [total, rate, throughput]         237013, 1500.01, 1500.00
+Duration      [total, attack, wait]             2m38s, 2m38s, 1.755ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.762ms, 1.701ms, 2.012ms, 2.155ms, 2.483ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:237013  
+Error Set:
+Requests      [total, rate, throughput]         238513, 1500.01, 1500.00
+Duration      [total, attack, wait]             2m39s, 2m39s, 1.691ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.762ms, 1.701ms, 2.012ms, 2.155ms, 2.483ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:238513  
+Error Set:
+Requests      [total, rate, throughput]         240012, 1500.01, 1499.99
+Duration      [total, attack, wait]             2m40s, 2m40s, 1.681ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.762ms, 1.701ms, 2.011ms, 2.155ms, 2.483ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:240012  
+Error Set:
+Requests      [total, rate, throughput]         241512, 1500.01, 1499.99
+Duration      [total, attack, wait]             2m41s, 2m41s, 1.723ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.762ms, 1.701ms, 2.011ms, 2.154ms, 2.483ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:241512  
+Error Set:
+Requests      [total, rate, throughput]         243013, 1500.01, 1499.99
+Duration      [total, attack, wait]             2m42s, 2m42s, 1.957ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.762ms, 1.701ms, 2.01ms, 2.154ms, 2.482ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:243013  
+Error Set:
+Requests      [total, rate, throughput]         244512, 1500.01, 1499.99
+Duration      [total, attack, wait]             2m43s, 2m43s, 1.724ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.762ms, 1.702ms, 2.01ms, 2.153ms, 2.482ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:244512  
+Error Set:
+Requests      [total, rate, throughput]         246013, 1500.01, 1499.99
+Duration      [total, attack, wait]             2m44s, 2m44s, 1.555ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.762ms, 1.702ms, 2.01ms, 2.153ms, 2.482ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:246013  
+Error Set:
+Requests      [total, rate, throughput]         247513, 1500.01, 1499.99
+Duration      [total, attack, wait]             2m45s, 2m45s, 1.727ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.762ms, 1.702ms, 2.01ms, 2.153ms, 2.481ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:247513  
+Error Set:
+Requests      [total, rate, throughput]         249012, 1500.01, 1499.99
+Duration      [total, attack, wait]             2m46s, 2m46s, 1.658ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.762ms, 1.703ms, 2.01ms, 2.153ms, 2.48ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:249012  
+Error Set:
+Requests      [total, rate, throughput]         250512, 1500.01, 1499.99
+Duration      [total, attack, wait]             2m47s, 2m47s, 1.665ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.762ms, 1.703ms, 2.01ms, 2.152ms, 2.48ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:250512  
+Error Set:
+Requests      [total, rate, throughput]         252013, 1500.01, 1500.00
+Duration      [total, attack, wait]             2m48s, 2m48s, 1.755ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.763ms, 1.703ms, 2.01ms, 2.152ms, 2.479ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:252013  
+Error Set:
+Requests      [total, rate, throughput]         253513, 1500.01, 1499.99
+Duration      [total, attack, wait]             2m49s, 2m49s, 1.589ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.763ms, 1.703ms, 2.009ms, 2.152ms, 2.48ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:253513  
+Error Set:
+Requests      [total, rate, throughput]         255013, 1500.01, 1500.00
+Duration      [total, attack, wait]             2m50s, 2m50s, 1.562ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.763ms, 1.703ms, 2.009ms, 2.152ms, 2.479ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:255013  
+Error Set:
+Requests      [total, rate, throughput]         256513, 1500.01, 1500.00
+Duration      [total, attack, wait]             2m51s, 2m51s, 1.624ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.763ms, 1.703ms, 2.009ms, 2.152ms, 2.48ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:256513  
+Error Set:
+Requests      [total, rate, throughput]         258012, 1500.01, 1499.99
+Duration      [total, attack, wait]             2m52s, 2m52s, 1.706ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.763ms, 1.703ms, 2.009ms, 2.152ms, 2.481ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:258012  
+Error Set:
+Requests      [total, rate, throughput]         259512, 1500.01, 1499.99
+Duration      [total, attack, wait]             2m53s, 2m53s, 1.693ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.763ms, 1.703ms, 2.009ms, 2.152ms, 2.48ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:259512  
+Error Set:
+Requests      [total, rate, throughput]         261013, 1500.01, 1500.00
+Duration      [total, attack, wait]             2m54s, 2m54s, 1.681ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.763ms, 1.703ms, 2.009ms, 2.152ms, 2.479ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:261013  
+Error Set:
+Requests      [total, rate, throughput]         262512, 1500.01, 1499.99
+Duration      [total, attack, wait]             2m55s, 2m55s, 1.641ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.763ms, 1.703ms, 2.009ms, 2.152ms, 2.479ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:262512  
+Error Set:
+Requests      [total, rate, throughput]         264013, 1500.00, 1499.99
+Duration      [total, attack, wait]             2m56s, 2m56s, 1.603ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.763ms, 1.703ms, 2.009ms, 2.151ms, 2.478ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:264013  
+Error Set:
+Requests      [total, rate, throughput]         265513, 1500.01, 1499.99
+Duration      [total, attack, wait]             2m57s, 2m57s, 1.645ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.763ms, 1.703ms, 2.008ms, 2.151ms, 2.478ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:265513  
+Error Set:
+Requests      [total, rate, throughput]         267013, 1500.01, 1500.00
+Duration      [total, attack, wait]             2m58s, 2m58s, 1.781ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.763ms, 1.703ms, 2.008ms, 2.151ms, 2.478ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:267013  
+Error Set:
+Requests      [total, rate, throughput]         268513, 1500.01, 1499.99
+Duration      [total, attack, wait]             2m59s, 2m59s, 2.037ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.763ms, 1.704ms, 2.008ms, 2.151ms, 2.477ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:268513  
+Error Set:
+Requests      [total, rate, throughput]         270013, 1500.01, 1499.99
+Duration      [total, attack, wait]             3m0s, 3m0s, 1.685ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.763ms, 1.704ms, 2.007ms, 2.15ms, 2.477ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:270013  
+Error Set:
+Requests      [total, rate, throughput]         271512, 1500.01, 1499.99
+Duration      [total, attack, wait]             3m1s, 3m1s, 1.643ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.763ms, 1.704ms, 2.007ms, 2.15ms, 2.476ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:271512  
+Error Set:
+Requests      [total, rate, throughput]         273013, 1500.01, 1499.99
+Duration      [total, attack, wait]             3m2s, 3m2s, 1.748ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.763ms, 1.704ms, 2.007ms, 2.15ms, 2.477ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:273013  
+Error Set:
+Requests      [total, rate, throughput]         274513, 1500.01, 1499.99
+Duration      [total, attack, wait]             3m3s, 3m3s, 1.635ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.763ms, 1.704ms, 2.008ms, 2.151ms, 2.478ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:274513  
+Error Set:
+Requests      [total, rate, throughput]         276014, 1500.01, 1499.99
+Duration      [total, attack, wait]             3m4s, 3m4s, 1.716ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.764ms, 1.704ms, 2.008ms, 2.151ms, 2.478ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:276014  
+Error Set:
+Requests      [total, rate, throughput]         277513, 1500.01, 1499.99
+Duration      [total, attack, wait]             3m5s, 3m5s, 2.088ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.764ms, 1.704ms, 2.008ms, 2.151ms, 2.477ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:277513  
+Error Set:
+Requests      [total, rate, throughput]         279013, 1500.01, 1499.99
+Duration      [total, attack, wait]             3m6s, 3m6s, 1.637ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.764ms, 1.704ms, 2.008ms, 2.151ms, 2.478ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:279013  
+Error Set:
+Requests      [total, rate, throughput]         280513, 1500.01, 1500.00
+Duration      [total, attack, wait]             3m7s, 3m7s, 1.661ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.764ms, 1.704ms, 2.008ms, 2.151ms, 2.478ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:280513  
+Error Set:
+Requests      [total, rate, throughput]         282012, 1500.00, 1499.99
+Duration      [total, attack, wait]             3m8s, 3m8s, 1.746ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.764ms, 1.704ms, 2.008ms, 2.151ms, 2.478ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:282012  
+Error Set:
+Requests      [total, rate, throughput]         283512, 1500.01, 1499.99
+Duration      [total, attack, wait]             3m9s, 3m9s, 1.708ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.764ms, 1.705ms, 2.008ms, 2.151ms, 2.479ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:283512  
+Error Set:
+Requests      [total, rate, throughput]         285012, 1500.00, 1499.99
+Duration      [total, attack, wait]             3m10s, 3m10s, 1.679ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.764ms, 1.705ms, 2.008ms, 2.151ms, 2.479ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:285012  
+Error Set:
+Requests      [total, rate, throughput]         286513, 1500.01, 1500.00
+Duration      [total, attack, wait]             3m11s, 3m11s, 1.666ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.765ms, 1.705ms, 2.009ms, 2.152ms, 2.48ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:286513  
+Error Set:
+Requests      [total, rate, throughput]         288013, 1500.01, 1500.00
+Duration      [total, attack, wait]             3m12s, 3m12s, 1.733ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.765ms, 1.705ms, 2.008ms, 2.151ms, 2.479ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:288013  
+Error Set:
+Requests      [total, rate, throughput]         289513, 1500.01, 1500.00
+Duration      [total, attack, wait]             3m13s, 3m13s, 1.735ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.764ms, 1.705ms, 2.008ms, 2.151ms, 2.479ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:289513  
+Error Set:
+Requests      [total, rate, throughput]         291013, 1500.01, 1500.00
+Duration      [total, attack, wait]             3m14s, 3m14s, 1.662ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.352ms, 1.764ms, 1.705ms, 2.008ms, 2.151ms, 2.479ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:291013  
+Error Set:
+Requests      [total, rate, throughput]         292513, 1500.01, 1500.00
+Duration      [total, attack, wait]             3m15s, 3m15s, 1.511ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.346ms, 1.764ms, 1.705ms, 2.008ms, 2.151ms, 2.479ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:292513  
+Error Set:
+Requests      [total, rate, throughput]         294013, 1500.01, 1500.00
+Duration      [total, attack, wait]             3m16s, 3m16s, 1.807ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.346ms, 1.764ms, 1.704ms, 2.008ms, 2.15ms, 2.478ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:294013  
+Error Set:
+Requests      [total, rate, throughput]         295513, 1500.01, 1499.99
+Duration      [total, attack, wait]             3m17s, 3m17s, 1.629ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.346ms, 1.764ms, 1.704ms, 2.007ms, 2.15ms, 2.478ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:295513  
+Error Set:
+Requests      [total, rate, throughput]         297012, 1500.01, 1499.99
+Duration      [total, attack, wait]             3m18s, 3m18s, 1.721ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.346ms, 1.763ms, 1.704ms, 2.007ms, 2.15ms, 2.478ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:297012  
+Error Set:
+Requests      [total, rate, throughput]         298512, 1500.01, 1499.99
+Duration      [total, attack, wait]             3m19s, 3m19s, 1.732ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.346ms, 1.763ms, 1.704ms, 2.007ms, 2.15ms, 2.477ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:298512  
+Error Set:
+Requests      [total, rate, throughput]         300013, 1500.01, 1499.99
+Duration      [total, attack, wait]             3m20s, 3m20s, 1.763ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.346ms, 1.763ms, 1.704ms, 2.006ms, 2.149ms, 2.477ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:300013  
+Error Set:
+Requests      [total, rate, throughput]         301513, 1500.01, 1500.00
+Duration      [total, attack, wait]             3m21s, 3m21s, 1.764ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.346ms, 1.763ms, 1.704ms, 2.006ms, 2.149ms, 2.476ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:301513  
+Error Set:
+Requests      [total, rate, throughput]         303012, 1500.00, 1499.99
+Duration      [total, attack, wait]             3m22s, 3m22s, 2.09ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.346ms, 1.763ms, 1.704ms, 2.006ms, 2.148ms, 2.476ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:303012  
+Error Set:
+Requests      [total, rate, throughput]         304513, 1500.01, 1499.99
+Duration      [total, attack, wait]             3m23s, 3m23s, 1.752ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.346ms, 1.762ms, 1.703ms, 2.006ms, 2.148ms, 2.475ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:304513  
+Error Set:
+Requests      [total, rate, throughput]         306012, 1500.01, 1499.99
+Duration      [total, attack, wait]             3m24s, 3m24s, 1.783ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.346ms, 1.762ms, 1.703ms, 2.005ms, 2.148ms, 2.475ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:306012  
+Error Set:
+Requests      [total, rate, throughput]         307513, 1500.01, 1499.99
+Duration      [total, attack, wait]             3m25s, 3m25s, 2.517ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.346ms, 1.762ms, 1.703ms, 2.005ms, 2.147ms, 2.475ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:307513  
+Error Set:
+Requests      [total, rate, throughput]         309013, 1500.00, 1499.99
+Duration      [total, attack, wait]             3m26s, 3m26s, 1.705ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.346ms, 1.762ms, 1.703ms, 2.005ms, 2.147ms, 2.474ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:309013  
+Error Set:
+Requests      [total, rate, throughput]         310514, 1500.01, 1499.99
+Duration      [total, attack, wait]             3m27s, 3m27s, 1.89ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.346ms, 1.762ms, 1.703ms, 2.005ms, 2.147ms, 2.474ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:310514  
+Error Set:
+Requests      [total, rate, throughput]         312012, 1500.01, 1499.99
+Duration      [total, attack, wait]             3m28s, 3m28s, 1.679ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.346ms, 1.762ms, 1.703ms, 2.005ms, 2.147ms, 2.474ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:312012  
+Error Set:
+Requests      [total, rate, throughput]         313513, 1500.01, 1500.00
+Duration      [total, attack, wait]             3m29s, 3m29s, 1.692ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.346ms, 1.762ms, 1.703ms, 2.004ms, 2.147ms, 2.474ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:313513  
+Error Set:
+Requests      [total, rate, throughput]         315013, 1500.01, 1500.00
+Duration      [total, attack, wait]             3m30s, 3m30s, 1.581ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.346ms, 1.762ms, 1.703ms, 2.004ms, 2.146ms, 2.473ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:315013  
+Error Set:
+Requests      [total, rate, throughput]         316513, 1500.01, 1499.99
+Duration      [total, attack, wait]             3m31s, 3m31s, 1.687ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.346ms, 1.762ms, 1.703ms, 2.003ms, 2.146ms, 2.473ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:316513  
+Error Set:
+Requests      [total, rate, throughput]         318013, 1500.01, 1500.00
+Duration      [total, attack, wait]             3m32s, 3m32s, 1.67ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.346ms, 1.762ms, 1.703ms, 2.003ms, 2.146ms, 2.473ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:318013  
+Error Set:
+Requests      [total, rate, throughput]         319513, 1500.01, 1500.00
+Duration      [total, attack, wait]             3m33s, 3m33s, 1.707ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.346ms, 1.762ms, 1.703ms, 2.003ms, 2.145ms, 2.473ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:319513  
+Error Set:
+Requests      [total, rate, throughput]         321012, 1500.01, 1499.99
+Duration      [total, attack, wait]             3m34s, 3m34s, 1.68ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.346ms, 1.761ms, 1.703ms, 2.003ms, 2.145ms, 2.473ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:321012  
+Error Set:
+Requests      [total, rate, throughput]         322513, 1500.01, 1499.99
+Duration      [total, attack, wait]             3m35s, 3m35s, 3.039ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.346ms, 1.761ms, 1.703ms, 2.003ms, 2.145ms, 2.472ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:322513  
+Error Set:
+Requests      [total, rate, throughput]         324013, 1500.01, 1500.00
+Duration      [total, attack, wait]             3m36s, 3m36s, 1.702ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.346ms, 1.761ms, 1.703ms, 2.003ms, 2.145ms, 2.472ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:324013  
+Error Set:
+Requests      [total, rate, throughput]         325513, 1500.01, 1500.00
+Duration      [total, attack, wait]             3m37s, 3m37s, 1.744ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.346ms, 1.761ms, 1.703ms, 2.003ms, 2.144ms, 2.473ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:325513  
+Error Set:
+Requests      [total, rate, throughput]         327013, 1500.01, 1500.00
+Duration      [total, attack, wait]             3m38s, 3m38s, 1.658ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.346ms, 1.761ms, 1.703ms, 2.003ms, 2.144ms, 2.473ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:327013  
+Error Set:
+Requests      [total, rate, throughput]         328513, 1500.01, 1500.00
+Duration      [total, attack, wait]             3m39s, 3m39s, 1.753ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.346ms, 1.761ms, 1.703ms, 2.003ms, 2.144ms, 2.473ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:328513  
+Error Set:
+Requests      [total, rate, throughput]         330012, 1500.01, 1499.99
+Duration      [total, attack, wait]             3m40s, 3m40s, 1.984ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.34ms, 1.761ms, 1.703ms, 2.002ms, 2.144ms, 2.473ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:330012  
+Error Set:
+Requests      [total, rate, throughput]         331513, 1500.01, 1500.00
+Duration      [total, attack, wait]             3m41s, 3m41s, 1.722ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.34ms, 1.761ms, 1.703ms, 2.002ms, 2.144ms, 2.472ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:331513  
+Error Set:
+Requests      [total, rate, throughput]         333013, 1500.01, 1500.00
+Duration      [total, attack, wait]             3m42s, 3m42s, 1.869ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.34ms, 1.761ms, 1.704ms, 2.002ms, 2.144ms, 2.473ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:333013  
+Error Set:
+Requests      [total, rate, throughput]         334513, 1500.01, 1500.00
+Duration      [total, attack, wait]             3m43s, 3m43s, 1.817ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.34ms, 1.761ms, 1.704ms, 2.002ms, 2.144ms, 2.472ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:334513  
+Error Set:
+Requests      [total, rate, throughput]         336013, 1500.01, 1500.00
+Duration      [total, attack, wait]             3m44s, 3m44s, 1.771ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.34ms, 1.761ms, 1.704ms, 2.002ms, 2.143ms, 2.472ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:336013  
+Error Set:
+Requests      [total, rate, throughput]         337513, 1500.01, 1500.00
+Duration      [total, attack, wait]             3m45s, 3m45s, 1.918ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.34ms, 1.761ms, 1.704ms, 2.002ms, 2.143ms, 2.471ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:337513  
+Error Set:
+Requests      [total, rate, throughput]         339013, 1500.01, 1499.99
+Duration      [total, attack, wait]             3m46s, 3m46s, 1.645ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.34ms, 1.761ms, 1.704ms, 2.002ms, 2.143ms, 2.471ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:339013  
+Error Set:
+Requests      [total, rate, throughput]         340513, 1500.01, 1500.00
+Duration      [total, attack, wait]             3m47s, 3m47s, 1.558ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.34ms, 1.761ms, 1.704ms, 2.002ms, 2.143ms, 2.472ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:340513  
+Error Set:
+Requests      [total, rate, throughput]         342013, 1500.00, 1499.99
+Duration      [total, attack, wait]             3m48s, 3m48s, 2.091ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.34ms, 1.76ms, 1.704ms, 2.001ms, 2.142ms, 2.471ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:342013  
+Error Set:
+Requests      [total, rate, throughput]         343514, 1500.01, 1500.00
+Duration      [total, attack, wait]             3m49s, 3m49s, 1.813ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.34ms, 1.76ms, 1.703ms, 2.001ms, 2.142ms, 2.47ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:343514  
+Error Set:
+Requests      [total, rate, throughput]         345013, 1500.01, 1499.99
+Duration      [total, attack, wait]             3m50s, 3m50s, 2.124ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.34ms, 1.76ms, 1.703ms, 2.001ms, 2.141ms, 2.47ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:345013  
+Error Set:
+Requests      [total, rate, throughput]         346513, 1500.01, 1500.00
+Duration      [total, attack, wait]             3m51s, 3m51s, 1.665ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  860.607µs, 1.76ms, 1.703ms, 2.001ms, 2.142ms, 2.471ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:346513  
+Error Set:
+Requests      [total, rate, throughput]         348013, 1500.01, 1500.00
+Duration      [total, attack, wait]             3m52s, 3m52s, 1.858ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  860.607µs, 1.759ms, 1.703ms, 2.001ms, 2.142ms, 2.473ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:348013  
+Error Set:
+Requests      [total, rate, throughput]         349513, 1500.01, 1500.00
+Duration      [total, attack, wait]             3m53s, 3m53s, 1.68ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  852.508µs, 1.758ms, 1.703ms, 2.001ms, 2.143ms, 2.475ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:349513  
+Error Set:
+Requests      [total, rate, throughput]         351012, 1500.01, 1500.00
+Duration      [total, attack, wait]             3m54s, 3m54s, 1.705ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  852.508µs, 1.758ms, 1.703ms, 2.001ms, 2.144ms, 2.48ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:351012  
+Error Set:
+Requests      [total, rate, throughput]         352513, 1500.01, 1500.00
+Duration      [total, attack, wait]             3m55s, 3m55s, 1.626ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  852.508µs, 1.757ms, 1.702ms, 2.001ms, 2.144ms, 2.479ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:352513  
+Error Set:
+Requests      [total, rate, throughput]         354013, 1500.01, 1500.00
+Duration      [total, attack, wait]             3m56s, 3m56s, 1.59ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  849.152µs, 1.756ms, 1.702ms, 2.001ms, 2.144ms, 2.479ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:354013  
+Error Set:
+Requests      [total, rate, throughput]         355513, 1500.01, 1499.99
+Duration      [total, attack, wait]             3m57s, 3m57s, 2.176ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.755ms, 1.702ms, 2.001ms, 2.144ms, 2.48ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:355513  
+Error Set:
+Requests      [total, rate, throughput]         357013, 1500.01, 1500.00
+Duration      [total, attack, wait]             3m58s, 3m58s, 1.666ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.755ms, 1.702ms, 2.001ms, 2.144ms, 2.482ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:357013  
+Error Set:
+Requests      [total, rate, throughput]         358514, 1500.01, 1500.00
+Duration      [total, attack, wait]             3m59s, 3m59s, 1.597ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.754ms, 1.701ms, 2ms, 2.144ms, 2.483ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:358514  
+Error Set:
+Requests      [total, rate, throughput]         360012, 1500.00, 1499.99
+Duration      [total, attack, wait]             4m0s, 4m0s, 1.559ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.753ms, 1.701ms, 2.001ms, 2.145ms, 2.485ms, 9.36ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:360012  
+Error Set:
+Requests      [total, rate, throughput]         361514, 1500.01, 1500.00
+Duration      [total, attack, wait]             4m1s, 4m1s, 1.687ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.753ms, 1.701ms, 2.001ms, 2.146ms, 2.487ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:361514  
+Error Set:
+Requests      [total, rate, throughput]         363013, 1500.01, 1500.00
+Duration      [total, attack, wait]             4m2s, 4m2s, 1.682ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.752ms, 1.701ms, 2.001ms, 2.146ms, 2.488ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:363013  
+Error Set:
+Requests      [total, rate, throughput]         364513, 1500.01, 1500.00
+Duration      [total, attack, wait]             4m3s, 4m3s, 1.451ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.752ms, 1.7ms, 2.001ms, 2.146ms, 2.489ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:364513  
+Error Set:
+Requests      [total, rate, throughput]         366014, 1500.01, 1500.00
+Duration      [total, attack, wait]             4m4s, 4m4s, 1.601ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.751ms, 1.7ms, 2ms, 2.146ms, 2.49ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:366014  
+Error Set:
+Requests      [total, rate, throughput]         367514, 1500.01, 1500.00
+Duration      [total, attack, wait]             4m5s, 4m5s, 1.656ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.75ms, 1.7ms, 2ms, 2.147ms, 2.491ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:367514  
+Error Set:
+Requests      [total, rate, throughput]         369014, 1500.01, 1500.00
+Duration      [total, attack, wait]             4m6s, 4m6s, 1.668ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.749ms, 1.699ms, 2ms, 2.147ms, 2.492ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:369014  
+Error Set:
+Requests      [total, rate, throughput]         370512, 1500.00, 1499.99
+Duration      [total, attack, wait]             4m7s, 4m7s, 1.675ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.749ms, 1.699ms, 2.001ms, 2.148ms, 2.494ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:370512  
+Error Set:
+Requests      [total, rate, throughput]         372015, 1500.01, 1500.00
+Duration      [total, attack, wait]             4m8s, 4m8s, 1.618ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.748ms, 1.699ms, 2.001ms, 2.149ms, 2.495ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:372015  
+Error Set:
+Requests      [total, rate, throughput]         373513, 1500.01, 1500.00
+Duration      [total, attack, wait]             4m9s, 4m9s, 1.764ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.747ms, 1.699ms, 2.001ms, 2.15ms, 2.5ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:373513  
+Error Set:
+Requests      [total, rate, throughput]         375013, 1500.01, 1500.00
+Duration      [total, attack, wait]             4m10s, 4m10s, 1.582ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.747ms, 1.698ms, 2.002ms, 2.151ms, 2.504ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:375013  
+Error Set:
+Requests      [total, rate, throughput]         376513, 1500.01, 1500.00
+Duration      [total, attack, wait]             4m11s, 4m11s, 1.718ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.746ms, 1.698ms, 2.002ms, 2.152ms, 2.506ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:376513  
+Error Set:
+Requests      [total, rate, throughput]         378013, 1500.00, 1500.00
+Duration      [total, attack, wait]             4m12s, 4m12s, 1.054ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.745ms, 1.698ms, 2.001ms, 2.152ms, 2.508ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:378013  
+Error Set:
+Requests      [total, rate, throughput]         379514, 1500.01, 1500.00
+Duration      [total, attack, wait]             4m13s, 4m13s, 1.452ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.744ms, 1.698ms, 2.001ms, 2.152ms, 2.51ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:379514  
+Error Set:
+Requests      [total, rate, throughput]         381013, 1500.00, 1500.00
+Duration      [total, attack, wait]             4m14s, 4m14s, 986.331µs
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.744ms, 1.697ms, 2.001ms, 2.152ms, 2.512ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:381013  
+Error Set:
+Requests      [total, rate, throughput]         382512, 1500.00, 1499.99
+Duration      [total, attack, wait]             4m15s, 4m15s, 1.6ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.743ms, 1.697ms, 2.001ms, 2.153ms, 2.515ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:382512  
+Error Set:
+Requests      [total, rate, throughput]         384013, 1500.01, 1499.99
+Duration      [total, attack, wait]             4m16s, 4m16s, 2.452ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.743ms, 1.697ms, 2.003ms, 2.156ms, 2.525ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:384013  
+Error Set:
+Requests      [total, rate, throughput]         385512, 1500.00, 1499.99
+Duration      [total, attack, wait]             4m17s, 4m17s, 1.514ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.744ms, 1.697ms, 2.004ms, 2.159ms, 2.531ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:385512  
+Error Set:
+Requests      [total, rate, throughput]         387012, 1500.00, 1499.99
+Duration      [total, attack, wait]             4m18s, 4m18s, 1.514ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.744ms, 1.697ms, 2.005ms, 2.16ms, 2.535ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:387012  
+Error Set:
+Requests      [total, rate, throughput]         388513, 1500.01, 1499.99
+Duration      [total, attack, wait]             4m19s, 4m19s, 2.445ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.744ms, 1.697ms, 2.005ms, 2.16ms, 2.537ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:388513  
+Error Set:
+Requests      [total, rate, throughput]         390012, 1500.00, 1499.99
+Duration      [total, attack, wait]             4m20s, 4m20s, 1.46ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.743ms, 1.697ms, 2.005ms, 2.162ms, 2.541ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:390012  
+Error Set:
+Requests      [total, rate, throughput]         391513, 1500.01, 1500.00
+Duration      [total, attack, wait]             4m21s, 4m21s, 1.783ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.743ms, 1.697ms, 2.006ms, 2.164ms, 2.543ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:391513  
+Error Set:
+Requests      [total, rate, throughput]         393012, 1500.00, 1499.99
+Duration      [total, attack, wait]             4m22s, 4m22s, 1.587ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.743ms, 1.697ms, 2.007ms, 2.166ms, 2.548ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:393012  
+Error Set:
+Requests      [total, rate, throughput]         394514, 1500.00, 1500.00
+Duration      [total, attack, wait]             4m23s, 4m23s, 1.531ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.743ms, 1.697ms, 2.007ms, 2.168ms, 2.552ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:394514  
+Error Set:
+Requests      [total, rate, throughput]         396012, 1500.01, 1499.99
+Duration      [total, attack, wait]             4m24s, 4m24s, 2.62ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.743ms, 1.697ms, 2.008ms, 2.169ms, 2.555ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:396012  
+Error Set:
+Requests      [total, rate, throughput]         397513, 1500.01, 1500.00
+Duration      [total, attack, wait]             4m25s, 4m25s, 1.698ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.743ms, 1.697ms, 2.009ms, 2.172ms, 2.559ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:397513  
+Error Set:
+Requests      [total, rate, throughput]         399012, 1500.00, 1499.99
+Duration      [total, attack, wait]             4m26s, 4m26s, 1.685ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.743ms, 1.697ms, 2.01ms, 2.174ms, 2.563ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:399012  
+Error Set:
+Requests      [total, rate, throughput]         400513, 1500.00, 1500.00
+Duration      [total, attack, wait]             4m27s, 4m27s, 1.454ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.743ms, 1.697ms, 2.01ms, 2.176ms, 2.569ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:400513  
+Error Set:
+Requests      [total, rate, throughput]         402014, 1500.01, 1500.00
+Duration      [total, attack, wait]             4m28s, 4m28s, 1.467ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.742ms, 1.697ms, 2.011ms, 2.177ms, 2.571ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:402014  
+Error Set:
+Requests      [total, rate, throughput]         403512, 1500.01, 1499.99
+Duration      [total, attack, wait]             4m29s, 4m29s, 2.381ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.742ms, 1.696ms, 2.011ms, 2.178ms, 2.574ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:403512  
+Error Set:
+Requests      [total, rate, throughput]         405014, 1500.01, 1500.00
+Duration      [total, attack, wait]             4m30s, 4m30s, 1.239ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.741ms, 1.696ms, 2.011ms, 2.179ms, 2.576ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:405014  
+Error Set:
+Requests      [total, rate, throughput]         406513, 1500.00, 1499.99
+Duration      [total, attack, wait]             4m31s, 4m31s, 1.862ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.741ms, 1.696ms, 2.012ms, 2.179ms, 2.579ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:406513  
+Error Set:
+Requests      [total, rate, throughput]         408015, 1500.01, 1500.00
+Duration      [total, attack, wait]             4m32s, 4m32s, 1.711ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.741ms, 1.696ms, 2.012ms, 2.181ms, 2.585ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:408015  
+Error Set:
+Requests      [total, rate, throughput]         409513, 1500.00, 1499.99
+Duration      [total, attack, wait]             4m33s, 4m33s, 1.672ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.74ms, 1.696ms, 2.013ms, 2.182ms, 2.591ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:409513  
+Error Set:
+Requests      [total, rate, throughput]         411013, 1500.01, 1500.00
+Duration      [total, attack, wait]             4m34s, 4m34s, 2.327ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.74ms, 1.696ms, 2.014ms, 2.184ms, 2.596ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:411013  
+Error Set:
+Requests      [total, rate, throughput]         412514, 1500.00, 1500.00
+Duration      [total, attack, wait]             4m35s, 4m35s, 972.175µs
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.74ms, 1.696ms, 2.014ms, 2.185ms, 2.6ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:412514  
+Error Set:
+Requests      [total, rate, throughput]         414013, 1500.01, 1499.99
+Duration      [total, attack, wait]             4m36s, 4m36s, 2.518ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.74ms, 1.696ms, 2.015ms, 2.187ms, 2.604ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:414013  
+Error Set:
+Requests      [total, rate, throughput]         415513, 1500.00, 1500.00
+Duration      [total, attack, wait]             4m37s, 4m37s, 1.485ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.74ms, 1.696ms, 2.016ms, 2.19ms, 2.609ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:415513  
+Error Set:
+Requests      [total, rate, throughput]         417014, 1500.01, 1500.00
+Duration      [total, attack, wait]             4m38s, 4m38s, 1.719ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.74ms, 1.696ms, 2.016ms, 2.192ms, 2.614ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:417014  
+Error Set:
+Requests      [total, rate, throughput]         418515, 1500.01, 1500.00
+Duration      [total, attack, wait]             4m39s, 4m39s, 1.003ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.739ms, 1.696ms, 2.017ms, 2.193ms, 2.618ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:418515  
+Error Set:
+Requests      [total, rate, throughput]         420013, 1500.00, 1500.00
+Duration      [total, attack, wait]             4m40s, 4m40s, 1.439ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.739ms, 1.696ms, 2.018ms, 2.195ms, 2.623ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:420013  
+Error Set:
+Requests      [total, rate, throughput]         421513, 1500.01, 1500.00
+Duration      [total, attack, wait]             4m41s, 4m41s, 1.894ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.739ms, 1.695ms, 2.018ms, 2.197ms, 2.626ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:421513  
+Error Set:
+Requests      [total, rate, throughput]         423014, 1500.01, 1500.00
+Duration      [total, attack, wait]             4m42s, 4m42s, 1.696ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.738ms, 1.695ms, 2.018ms, 2.197ms, 2.627ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:423014  
+Error Set:
+Requests      [total, rate, throughput]         424513, 1500.00, 1500.00
+Duration      [total, attack, wait]             4m43s, 4m43s, 920.646µs
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.738ms, 1.695ms, 2.019ms, 2.198ms, 2.629ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:424513  
+Error Set:
+Requests      [total, rate, throughput]         426014, 1500.01, 1500.00
+Duration      [total, attack, wait]             4m44s, 4m44s, 1.659ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.737ms, 1.695ms, 2.018ms, 2.198ms, 2.629ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:426014  
+Error Set:
+Requests      [total, rate, throughput]         427513, 1500.01, 1499.99
+Duration      [total, attack, wait]             4m45s, 4m45s, 2.54ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.737ms, 1.695ms, 2.018ms, 2.199ms, 2.631ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:427513  
+Error Set:
+Requests      [total, rate, throughput]         429014, 1500.01, 1500.00
+Duration      [total, attack, wait]             4m46s, 4m46s, 1.498ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.736ms, 1.695ms, 2.018ms, 2.199ms, 2.632ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:429014  
+Error Set:
+Requests      [total, rate, throughput]         430511, 1500.00, 1499.99
+Duration      [total, attack, wait]             4m47s, 4m47s, 2.041ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.736ms, 1.694ms, 2.018ms, 2.199ms, 2.632ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:430511  
+Error Set:
+Requests      [total, rate, throughput]         432013, 1500.00, 1500.00
+Duration      [total, attack, wait]             4m48s, 4m48s, 974.195µs
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.736ms, 1.694ms, 2.019ms, 2.201ms, 2.634ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:432013  
+Error Set:
+Requests      [total, rate, throughput]         433513, 1500.01, 1500.00
+Duration      [total, attack, wait]             4m49s, 4m49s, 1.81ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.736ms, 1.694ms, 2.02ms, 2.203ms, 2.636ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:433513  
+Error Set:
+Requests      [total, rate, throughput]         435013, 1500.01, 1499.99
+Duration      [total, attack, wait]             4m50s, 4m50s, 2.458ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.736ms, 1.694ms, 2.021ms, 2.206ms, 2.641ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:435013  
+Error Set:
+Requests      [total, rate, throughput]         436515, 1500.01, 1500.00
+Duration      [total, attack, wait]             4m51s, 4m51s, 1.937ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.737ms, 1.695ms, 2.023ms, 2.211ms, 2.645ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:436515  
+Error Set:
+Requests      [total, rate, throughput]         438012, 1500.00, 1499.99
+Duration      [total, attack, wait]             4m52s, 4m52s, 1.661ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.737ms, 1.695ms, 2.024ms, 2.213ms, 2.647ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:438012  
+Error Set:
+Requests      [total, rate, throughput]         439514, 1500.01, 1500.00
+Duration      [total, attack, wait]             4m53s, 4m53s, 1.686ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.737ms, 1.695ms, 2.024ms, 2.215ms, 2.648ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:439514  
+Error Set:
+Requests      [total, rate, throughput]         441014, 1500.01, 1500.00
+Duration      [total, attack, wait]             4m54s, 4m54s, 1.667ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.736ms, 1.694ms, 2.025ms, 2.218ms, 2.65ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:441014  
+Error Set:
+Requests      [total, rate, throughput]         442513, 1500.01, 1500.00
+Duration      [total, attack, wait]             4m55s, 4m55s, 1.884ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.736ms, 1.695ms, 2.026ms, 2.221ms, 2.651ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:442513  
+Error Set:
+Requests      [total, rate, throughput]         444013, 1500.01, 1500.00
+Duration      [total, attack, wait]             4m56s, 4m56s, 1.772ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.737ms, 1.695ms, 2.027ms, 2.225ms, 2.655ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:444013  
+Error Set:
+Requests      [total, rate, throughput]         445514, 1500.01, 1500.00
+Duration      [total, attack, wait]             4m57s, 4m57s, 1.638ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.305µs, 1.737ms, 1.695ms, 2.029ms, 2.229ms, 2.658ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:445514  
+Error Set:
+Requests      [total, rate, throughput]         447014, 1500.01, 1500.00
+Duration      [total, attack, wait]             4m58s, 4m58s, 1.668ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  832.194µs, 1.737ms, 1.695ms, 2.03ms, 2.231ms, 2.661ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:447014  
+Error Set:
+Requests      [total, rate, throughput]         448513, 1500.01, 1500.00
+Duration      [total, attack, wait]             4m59s, 4m59s, 1.632ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  819.095µs, 1.737ms, 1.695ms, 2.031ms, 2.234ms, 2.664ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:448513  
+Error Set:
+Requests      [total, rate, throughput]         450001, 1500.00, 1500.00
+Duration      [total, attack, wait]             5m0s, 5m0s, 1.45ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  819.095µs, 1.737ms, 1.695ms, 2.032ms, 2.236ms, 2.668ms, 207.406ms
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:450001  
+Error Set:

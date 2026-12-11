@@ -19,6 +19,7 @@ sur l'infrastructure déployée par ce dépôt (`1-vpc`, `2-ami`, `3-autoscaling
 | 3 | Netdata (AMI v2), `<DNS LB>:8080` → Netdata | [02](#2-ami), [06](#5-accès-http-site-et-netdata), [12](#5-accès-http-site-et-netdata) | ✅ AMI `resto-v2`, dashboard Netdata via le port 8080 du LB |
 | 4 | Autoscaling fonctionnel, policies CloudWatch ≥ 20 % / < 20 % | [05](#4-auto-scaling-group), [08](#7-test-de-charge-scale-out-puis-scale-in), [30–32](#8-graphes-cloudwatch), [09](#9-historique-aws) | ✅ 1→2 instances sous charge, 2→1 au repos (2 fois) |
 | + | Auto-réparation | [07](#6-auto-réparation) | ✅ Instance détruite remplacée en ~1 min 30 |
+| 5 | c5.large + vegeta à 1 500 req/s | [10, 41–45](#10-partie-5-vegeta-à-1500-reqs-depuis-une-c5large) | ✅ 450 001 requêtes, 100 % de 200, p99 2,7 ms, scale-out 1→2 puis scale-in |
 
 ---
 
@@ -157,6 +158,70 @@ et activités de l'ASG.
 > groupe était déjà à son minimum : AWS exécute la policy mais ne descend pas sous
 > `min_size = 1`. C'est le comportement attendu.
 
+## 10. Partie 5, vegeta à 1500 req/s depuis une c5.large
+
+Une instance **c5.large** (2 vCPU), créée par [`4-load-test`](../4-load-test/main.tf) dans un
+subnet public, bombarde le load balancer avec [vegeta](https://github.com/tsenart/vegeta)
+à **1 500 requêtes par seconde pendant 300 s** (450 000 requêtes) :
+
+```bash
+echo "GET http://resto-alb-public-392292655.us-east-1.elb.amazonaws.com/" \
+  | vegeta attack -rate=1500/s -duration=300s -max-body=0 \
+  | tee results.bin | vegeta report -every=1s
+```
+
+> `-max-body=0` : vegeta ne garde pas le corps des réponses (20 Ko chacune). Sans cette option,
+> le premier essai a rempli le disque de l'injecteur (5 Go) au bout de 166 s et s'est arrêté
+> (log conservé : [`10-vegeta-essai1-disque-plein.txt`](logs/10-vegeta-essai1-disque-plein.txt)).
+> Pour la même raison, le rapport affiche `Bytes In 0` : les octets ont bien été reçus, mais pas stockés.
+
+### Résultat vegeta
+
+| Mesure | Valeur |
+|--------|--------|
+| Requêtes envoyées | **450 001** en 5 min 00 s |
+| Débit obtenu | **1 500 req/s** |
+| Succès | **100 %** (450 001 × HTTP 200, aucune erreur) |
+| Latence p50 / p90 / p99 | **1,7 ms / 2,0 ms / 2,7 ms** |
+| Latence max | 207 ms (une seule requête, à T+240 s, au moment où la 2ᵉ instance rejoint l'ALB) |
+
+### Réaction de l'autoscaling
+
+| UTC | Événement |
+|-----|-----------|
+| 10:57:24 | Début de l'attaque, 1 instance |
+| ~10:58 | CPU moyen ≈ 40 % (nginx sert 1 500 pages/s, ~61 Mbit/s en sortie) |
+| 11:00:05 | `resto-cpu-high` en ALARM → **scale-out 1 → 2** |
+| 11:01:17 | 2 instances en service et saines ; la charge est partagée, le CPU moyen redescend vers 20 % |
+| 11:02:24 | Fin de l'attaque |
+| 11:05:03 | `resto-cpu-low` en ALARM → **scale-in 2 → 1** |
+
+![vegeta 1500 req/s](captures/10-vegeta-1500rps.png)
+
+Latence de chaque requête pendant les 300 s (`vegeta plot`) :
+
+![Latences vegeta](captures/42-vegeta-latences.png)
+
+Netdata sur l'instance pendant l'attaque : CPU ≈ 34 %, ~61 Mbit/s envoyés :
+
+![Netdata sous vegeta](captures/41-vegeta-netdata-sous-charge.png)
+
+CloudWatch, côté load balancer : ~90 000 requêtes par minute, toutes en 2xx, aucune erreur 5xx :
+
+![CloudWatch requêtes](captures/43-vegeta-cloudwatch-requetes.png)
+
+CPU moyen du groupe et nombre d'instances : le CPU dépasse 20 %, l'ASG passe à 2 instances,
+puis revient à 1 après l'attaque :
+
+![CloudWatch CPU et instances](captures/44-vegeta-cloudwatch-cpu-instances.png)
+
+Temps de réponse des instances vu par l'ALB :
+
+![CloudWatch latence](captures/45-vegeta-cloudwatch-latence.png)
+
+Fichiers bruts : [`10-vegeta-rapport.json`](logs/10-vegeta-rapport.json) (rapport final) et
+[`10-vegeta-report-every-1s.txt`](logs/10-vegeta-report-every-1s.txt) (rapport cumulé, seconde par seconde).
+
 ---
 
 ## Contenu du dossier
@@ -167,4 +232,5 @@ et activités de l'ASG.
 | `captures/10-…12-*.png` | Captures du site et de Netdata (navigateur Chrome) |
 | `captures/20-…21-*.png` | Captures Netdata pendant le test de charge |
 | `captures/30-…32-*.png` | Graphes générés par CloudWatch |
+| `captures/10-vegeta-*.png`, `40-…45-*.png` | Partie 5 : test vegeta (log, Netdata, latences, CloudWatch) |
 | `logs/*.txt` | Sorties texte brutes, horodatées, des mêmes commandes |

@@ -1,0 +1,55 @@
+# Etape 3 - Application Load Balancer — 2026-12-11 09:55:53 UTC
+$ aws elbv2 describe-load-balancers --names resto-alb-public --query 'LoadBalancers[].[LoadBalancerName,Scheme,State.Code,DNSName]' --output table
+-------------------------------------------------------------------------------------------------------------
+|                                           DescribeLoadBalancers                                           |
++------------------+------------------+---------+-----------------------------------------------------------+
+|  resto-alb-public|  internet-facing |  active |  resto-alb-public-392292655.us-east-1.elb.amazonaws.com   |
++------------------+------------------+---------+-----------------------------------------------------------+
+
+$ aws elbv2 describe-listeners --load-balancer-arn $LB --query 'Listeners[].[Port,Protocol,DefaultActions[0].Type,DefaultActions[0].TargetGroupArn]' --output text | sed -E 's#arn:aws:elasticloadbalancing:[^/]+/##; s#/[0-9a-f]+$##' | awk '{printf "ALB :%-5s %s  --%s-->  %s\n", $1, $2, $3, $4}'
+ALB :80    HTTP  --forward-->  resto-http
+ALB :8080  HTTP  --forward-->  resto-netdata
+
+$ aws elbv2 describe-target-groups --names resto-http resto-netdata --query 'TargetGroups[].[TargetGroupName,Port,Protocol,HealthCheckPath,HealthCheckIntervalSeconds]' --output table
+----------------------------------------------------------
+|                  DescribeTargetGroups                  |
++----------------+--------+-------+----------------+-----+
+|  resto-http    |  8080  |  HTTP |  /             |  15 |
+|  resto-netdata |  19999 |  HTTP |  /api/v1/info  |  15 |
++----------------+--------+-------+----------------+-----+
+
+$ aws elbv2 describe-target-health --target-group-arn $TGH --query 'TargetHealthDescriptions[].[`resto-http`,Target.Id,Target.Port,TargetHealth.State]' --output table
+----------------------------------------------------------
+|                  DescribeTargetHealth                  |
++-------------+-----------------------+-------+----------+
+|  resto-http |  i-02a60c706a65bddd7  |  8080 |  healthy |
++-------------+-----------------------+-------+----------+
+
+$ aws elbv2 describe-target-health --target-group-arn $TGN --query 'TargetHealthDescriptions[].[`resto-netdata`,Target.Id,Target.Port,TargetHealth.State]' --output table
+--------------------------------------------------------------
+|                    DescribeTargetHealth                    |
++----------------+-----------------------+--------+----------+
+|  resto-netdata |  i-02a60c706a65bddd7  |  19999 |  healthy |
++----------------+-----------------------+--------+----------+
+
+$ aws ec2 describe-security-groups --group-ids ${SGS//,/ } --query 'SecurityGroups[].[GroupName,GroupId]' --output table
+--------------------------------------------
+|          DescribeSecurityGroups          |
++-----------------+------------------------+
+|  insset-bastion |  sg-05f5fc305495c9174  |
+|  resto-alb      |  sg-094d283a3abe37d62  |
+|  resto          |  sg-0310ad9d6a49423d3  |
++-----------------+------------------------+
+
+$ aws ec2 describe-security-group-rules --filters Name=group-id,Values=$SGS --query 'sort_by(SecurityGroupRules,&GroupId)[?IsEgress==`false`].[GroupId,FromPort,CidrIpv4||ReferencedGroupInfo.GroupId,Description]' --output table
+------------------------------------------------------------------------------------
+|                            DescribeSecurityGroupRules                            |
++----------------------+--------+------------------------+-------------------------+
+|  sg-0310ad9d6a49423d3|  8080  |  sg-094d283a3abe37d62  |  nginx depuis ALB       |
+|  sg-0310ad9d6a49423d3|  19999 |  sg-094d283a3abe37d62  |  Netdata depuis ALB     |
+|  sg-0310ad9d6a49423d3|  22    |  sg-05f5fc305495c9174  |  SSH depuis le bastion  |
+|  sg-05f5fc305495c9174|  22    |  0.0.0.0/0             |  SSH                    |
+|  sg-094d283a3abe37d62|  8080  |  0.0.0.0/0             |  Netdata                |
+|  sg-094d283a3abe37d62|  80    |  0.0.0.0/0             |  Site web               |
++----------------------+--------+------------------------+-------------------------+
+

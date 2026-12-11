@@ -1,0 +1,38 @@
+# Partie 5 - Test de charge vegeta a 1500 req/s depuis une c5.large — 2026-12-11 10:47:12 UTC
+$ ssh ubuntu@54.163.204.23 'curl -s http://169.254.169.254/... ; nproc ; vegeta -version'
+injecteur : c5.large / 2 vCPU / Version: v12.12.0
+
+# Etat initial : CPU   3.6% | alarmes high=OK    low=ALARM | ASG desire/en service 1/1 | cibles saines 1
+
+$ echo "GET http://resto-alb-public-392292655.us-east-1.elb.amazonaws.com/" | vegeta attack -rate=1500/s -duration=300s | tee results.bin | vegeta report -every=1s > report-live.txt
+1556 vegeta attack -rate=1500/s -duration=300s
+1558 vegeta report -every=1s
+
+# Suivi toutes les 20 s : heure UTC | CPU moyen ASG (CloudWatch) | alarmes | ASG desire/en service | cibles saines | stats vegeta des ~20 dernieres secondes
+10:47:33 T+0s | CPU   3.6% | high=OK    low=ALARM | ASG 1/1 | ALB healthy=1 | vegeta cumul:  req, debit /s, succes 100.00%, p50 1.647ms, p99 2.891ms, codes 200:9010  
+10:48:04 T+30s | CPU   3.9% | high=OK    low=ALARM | ASG 1/1 | ALB healthy=1 | vegeta cumul:  req, debit /s, succes 100.00%, p50 1.68ms, p99 19.618ms, codes 200:54006  
+10:48:34 T+59s | CPU   3.9% | high=OK    low=ALARM | ASG 1/1 | ALB healthy=1 | vegeta cumul:  req, debit /s, succes 100.00%, p50 1.75ms, p99 9.657ms, codes 200:99010  
+10:49:04 T+90s | CPU  37.6% | high=OK    low=OK    | ASG 1/1 | ALB healthy=1 | vegeta cumul:  req, debit /s, succes 100.00%, p50 1.773ms, p99 9.424ms, codes 200:145508  
+10:49:42 T+127s | CPU  37.6% | high=OK    low=OK    | ASG 1/1 | ALB healthy=1 | vegeta cumul:  req, debit /s, succes 100.00%, p50 1.783ms, p99 7.194ms, codes 200:201011  
+          >> capture 41-vegeta-netdata-sous-charge.png
+10:50:43 T+186s | CPU  40.1% | high=ALARM low=OK    | ASG 2/2 | ALB healthy=2 | vegeta cumul:  req, debit /s, succes 100.00%, p50 1.803ms, p99 15.068ms, codes 200:249010  
+          >> SCALE-OUT : 2 instances en service et saines
+          2026-12-11T10:50:09.856000+00:00	At 2026-12-11T10:50:05Z a monitor alarm resto-cpu-high in state ALARM triggered policy resto-scale-out changing the desired c
+          apacity from 1 to 2.  At 2026-12-11T10:50:07Z an instance was started in response to a difference between desired and actual capacity, increasing the capacity from 1
+           to 2.
+10:51:20 T+224s | CPU  17.6% | high=OK    low=OK    | ASG 2/2 | ALB healthy=2 | vegeta cumul:  req, debit /s, succes 100.00%, p50 1.803ms, p99 15.068ms, codes 200:249010  
+10:51:53 T+256s | CPU  17.6% | high=OK    low=ALARM | ASG 2/2 | ALB healthy=2 | vegeta cumul:  req, debit /s, succes 100.00%, p50 1.803ms, p99 15.068ms, codes 200:249010  
+10:53:01 T+309s | CPU   3.5% | high=OK    low=ALARM | ASG 2/2 | ALB healthy=2 | vegeta cumul:  req, debit /s, succes 100.00%, p50 1.803ms, p99 15.068ms, codes 200:249010  
+10:53:51 T+368s | CPU   3.5% | high=OK    low=ALARM | ASG 1/1 | ALB healthy=1 | vegeta: termine
+          >> SCALE-IN : retour a 1 instance
+          2026-12-11T10:53:14.294000+00:00	At 2026-12-11T10:53:03Z a monitor alarm resto-cpu-low in state ALARM triggered policy resto-scale-in changing the desired cap
+          acity from 2 to 1.  At 2026-12-11T10:53:14Z an instance was taken out of service in response to a difference between desired and actual capacity, shrinking the capac
+          ity from 2 to 1.  At 2026-12-11T10:53:14Z instance i-01783b3353e7a2305 was selected for termination.
+
+# Rapport final vegeta (300 s a 1500 req/s = 450 000 requetes demandees)
+$ vegeta report results.bin
+2026/12/11 10:54:23 unexpected EOF
+$ vegeta report -type='hist[0,10ms,25ms,50ms,100ms,250ms,500ms,1s,5s]' results.bin
+2026/12/11 10:55:02 unexpected EOF
+
+# Fin — 2026-12-11 10:55:01 UTC

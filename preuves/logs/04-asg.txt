@@ -1,0 +1,48 @@
+# Etape 4 - Auto Scaling Group et launch template — 2026-12-11 09:56:26 UTC
+$ aws autoscaling describe-auto-scaling-groups --auto-scaling-group-names resto-asg --query 'AutoScalingGroups[].{Nom:AutoScalingGroupName,Min:MinSize,Max:MaxSize,Desire:DesiredCapacity,HealthCheck:HealthCheckType,LaunchTemplate:LaunchTemplate.LaunchTemplateName,Version:LaunchTemplate.Version}' --output table
+-----------------------------------------------------------
+|                DescribeAutoScalingGroups                |
++-----------------+---------------------------------------+
+|  Desire         |  1                                    |
+|  HealthCheck    |  ELB                                  |
+|  LaunchTemplate |  resto-lt-36d21d2ad7cb9e5379b9a4c26a  |
+|  Max            |  2                                    |
+|  Min            |  1                                    |
+|  Nom            |  resto-asg                            |
+|  Version        |  1                                    |
++-----------------+---------------------------------------+
+
+$ aws autoscaling describe-auto-scaling-groups --auto-scaling-group-names resto-asg --query 'AutoScalingGroups[0].VPCZoneIdentifier' --output text | tr ',' '\n' | xargs aws ec2 describe-subnets --query 'Subnets[].[Tags[?Key==`Name`]|[0].Value,SubnetId]' --output table --subnet-ids
+-----------------------------------------------------------
+|                     DescribeSubnets                     |
++----------------------------+----------------------------+
+|  insset-private-us-east-1c |  subnet-01ca6c278b6a26577  |
+|  insset-private-us-east-1a |  subnet-0405c3201daa21667  |
+|  insset-private-us-east-1b |  subnet-0647d8912e8570f2c  |
++----------------------------+----------------------------+
+
+$ aws autoscaling describe-auto-scaling-groups --auto-scaling-group-names resto-asg --query 'AutoScalingGroups[0].TargetGroupARNs' --output text | tr '\t' '\n' | sed -E 's#.*:targetgroup/##; s#/[0-9a-f]+$##'
+resto-http
+resto-netdata
+
+$ aws ec2 describe-launch-template-versions --launch-template-name $(aws autoscaling describe-auto-scaling-groups --auto-scaling-group-names resto-asg --query 'AutoScalingGroups[0].LaunchTemplate.LaunchTemplateName' --output text) --versions '$Latest' --query 'LaunchTemplateVersions[].{AMI:LaunchTemplateData.ImageId,Type:LaunchTemplateData.InstanceType,Cle:LaunchTemplateData.KeyName,MonitoringDetaille:LaunchTemplateData.Monitoring.Enabled,IMDSv2:LaunchTemplateData.MetadataOptions.HttpTokens}' --output table
+-------------------------------------------------
+|        DescribeLaunchTemplateVersions         |
++---------------------+-------------------------+
+|  AMI                |  ami-0f011385f291d7b55  |
+|  Cle                |  vockey                 |
+|  IMDSv2             |  required               |
+|  MonitoringDetaille |  True                   |
+|  Type               |  t2.micro               |
++---------------------+-------------------------+
+
+$ aws ec2 describe-images --image-ids $(aws ec2 describe-launch-template-versions --launch-template-name $(aws autoscaling describe-auto-scaling-groups --auto-scaling-group-names resto-asg --query 'AutoScalingGroups[0].LaunchTemplate.LaunchTemplateName' --output text) --versions '$Latest' --query 'LaunchTemplateVersions[0].LaunchTemplateData.ImageId' --output text) --query 'Images[].[ImageId,Name]' --output text
+ami-0f011385f291d7b55	resto-v2
+
+$ aws autoscaling describe-auto-scaling-groups --auto-scaling-group-names resto-asg --query 'AutoScalingGroups[0].Instances[].[InstanceId,AvailabilityZone,LifecycleState,HealthStatus]' --output table
+---------------------------------------------------------------
+|                  DescribeAutoScalingGroups                  |
++----------------------+-------------+------------+-----------+
+|  i-02a60c706a65bddd7 |  us-east-1b |  InService |  Healthy  |
++----------------------+-------------+------------+-----------+
+

@@ -1,0 +1,21 @@
+# Etape 5 - Policies de scaling et alarmes CloudWatch — 2026-12-11 09:56:48 UTC
+$ aws autoscaling describe-policies --auto-scaling-group-name resto-asg --query 'ScalingPolicies[].{Policy:PolicyName,Type:PolicyType,Ajustement:ScalingAdjustment,Cooldown:Cooldown,Alarme:Alarms[0].AlarmName}' --output table
+----------------------------------------------------------------------------------
+|                                DescribePolicies                                |
++------------+-----------------+-----------+-------------------+-----------------+
+| Ajustement |     Alarme      | Cooldown  |      Policy       |      Type       |
++------------+-----------------+-----------+-------------------+-----------------+
+|  -1        |  resto-cpu-low  |  120      |  resto-scale-in   |  SimpleScaling  |
+|  1         |  resto-cpu-high |  120      |  resto-scale-out  |  SimpleScaling  |
++------------+-----------------+-----------+-------------------+-----------------+
+
+$ aws cloudwatch describe-alarms --alarm-names resto-cpu-high resto-cpu-low --query 'MetricAlarms[].{Alarme:AlarmName,Metrique:MetricName,Stat:Statistic,Comparaison:ComparisonOperator,Seuil:Threshold,Periode:Period,Periodes:EvaluationPeriods,Etat:StateValue}' --output table
+---------------------------------------------------------------------------------------------------------------------------
+|                                                     DescribeAlarms                                                      |
++----------------+---------------------------------+--------+-----------------+----------+-----------+--------+-----------+
+|     Alarme     |           Comparaison           | Etat   |    Metrique     | Periode  | Periodes  | Seuil  |   Stat    |
++----------------+---------------------------------+--------+-----------------+----------+-----------+--------+-----------+
+|  resto-cpu-high|  GreaterThanOrEqualToThreshold  |  OK    |  CPUUtilization |  60      |  2        |  20.0  |  Average  |
+|  resto-cpu-low |  LessThanThreshold              |  ALARM |  CPUUtilization |  60      |  2        |  20.0  |  Average  |
++----------------+---------------------------------+--------+-----------------+----------+-----------+--------+-----------+
+

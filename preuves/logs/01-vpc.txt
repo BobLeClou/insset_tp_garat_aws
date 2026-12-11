@@ -1,0 +1,51 @@
+# Etape 1 - VPC insset-vpc — 2026-12-11 09:54:27 UTC
+$ aws ec2 describe-vpcs --filters Name=tag:Name,Values=insset-vpc --query 'Vpcs[].[Tags[?Key==`Name`]|[0].Value,VpcId,CidrBlock,State]' --output table
+---------------------------------------------------------------------
+|                           DescribeVpcs                            |
++------------+-------------------------+--------------+-------------+
+|  insset-vpc|  vpc-0fb4ba9c21c795cee  |  10.0.0.0/16 |  available  |
++------------+-------------------------+--------------+-------------+
+
+$ aws ec2 describe-subnets --filters Name=vpc-id,Values=vpc-0fb4ba9c21c795cee --query 'sort_by(Subnets,&to_string(Tags[?Key==`Name`]|[0].Value))[].[Tags[?Key==`Name`]|[0].Value,AvailabilityZone,CidrBlock,MapPublicIpOnLaunch]' --output table
+-----------------------------------------------------------------------
+|                           DescribeSubnets                           |
++----------------------------+-------------+----------------+---------+
+|  insset-private-us-east-1a |  us-east-1a |  10.0.100.0/24 |  False  |
+|  insset-private-us-east-1b |  us-east-1b |  10.0.101.0/24 |  False  |
+|  insset-private-us-east-1c |  us-east-1c |  10.0.102.0/24 |  False  |
+|  insset-public-us-east-1a  |  us-east-1a |  10.0.0.0/24   |  True   |
+|  insset-public-us-east-1b  |  us-east-1b |  10.0.1.0/24   |  True   |
+|  insset-public-us-east-1c  |  us-east-1c |  10.0.2.0/24   |  True   |
++----------------------------+-------------+----------------+---------+
+
+$ aws ec2 describe-internet-gateways --filters Name=attachment.vpc-id,Values=vpc-0fb4ba9c21c795cee --query 'InternetGateways[].[Tags[?Key==`Name`]|[0].Value,InternetGatewayId,Attachments[0].State]' --output table
+------------------------------------------------------
+|              DescribeInternetGateways              |
++------------+-------------------------+-------------+
+|  insset-igw|  igw-00e8d6abaf94e55f0  |  available  |
++------------+-------------------------+-------------+
+
+$ aws ec2 describe-nat-gateways --filter Name=vpc-id,Values=vpc-0fb4ba9c21c795cee Name=state,Values=available --query 'NatGateways[].[Tags[?Key==`Name`]|[0].Value,NatGatewayId,State,NatGatewayAddresses[0].PublicIp]' --output table
+---------------------------------------------------------------------------------
+|                              DescribeNatGateways                              |
++------------------------+-------------------------+------------+---------------+
+|  insset-nat-us-east-1a |  nat-01952ef1c1893a980  |  available |  34.238.34.86 |
++------------------------+-------------------------+------------+---------------+
+
+$ aws ec2 describe-route-tables --filters Name=vpc-id,Values=vpc-0fb4ba9c21c795cee --query 'sort_by(RouteTables[?Tags],&to_string(Tags[?Key==`Name`]|[0].Value))[].[Tags[?Key==`Name`]|[0].Value,join(`  |  `,Routes[].join(` -> `,[DestinationCidrBlock,GatewayId||NatGatewayId]))]' --output table
+------------------------------------------------------------------------------------------
+|                                   DescribeRouteTables                                  |
++----------------------------+-----------------------------------------------------------+
+|  insset-private-us-east-1a |  10.0.0.0/16-> local|  0.0.0.0/0-> nat-01952ef1c1893a980  |
+|  insset-private-us-east-1b |  10.0.0.0/16-> local|  0.0.0.0/0-> nat-01952ef1c1893a980  |
+|  insset-private-us-east-1c |  10.0.0.0/16-> local|  0.0.0.0/0-> nat-01952ef1c1893a980  |
+|  insset-public             |  10.0.0.0/16-> local|  0.0.0.0/0-> igw-00e8d6abaf94e55f0  |
++----------------------------+-----------------------------------------------------------+
+
+$ aws ec2 describe-instances --filters Name=tag:Name,Values=insset-bastion Name=instance-state-name,Values=running --query 'Reservations[].Instances[].[Tags[?Key==`Name`]|[0].Value,InstanceId,KeyName,PublicIpAddress,PrivateIpAddress]' --output table
+-------------------------------------------------------------------------------------
+|                                 DescribeInstances                                 |
++----------------+-----------------------+---------+-----------------+--------------+
+|  insset-bastion|  i-078b2f719fed0782b  |  vockey |  54.172.158.120 |  10.0.0.215  |
++----------------+-----------------------+---------+-----------------+--------------+
+

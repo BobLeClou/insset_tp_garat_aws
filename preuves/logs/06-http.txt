@@ -1,0 +1,38 @@
+# Etape 6 - Acces HTTP via le load balancer — 2026-12-11 10:04:09 UTC
+$ terraform -chdir=../3-autoscaling output
+alb_dns_name = "resto-alb-public-392292655.us-east-1.elb.amazonaws.com"
+asg_name = "resto-asg"
+netdata_url = "http://resto-alb-public-392292655.us-east-1.elb.amazonaws.com:8080/v1/"
+website_url = "http://resto-alb-public-392292655.us-east-1.elb.amazonaws.com/"
+
+$ curl -sS -o /dev/null -w 'Site      http://$DNS/            -> HTTP %{http_code}  %{size_download} octets  %{time_total}s\n' http://$DNS/
+Site      http://$DNS/            -> HTTP 200  20104 octets  0.585495s
+
+$ curl -sSI http://$DNS/ | grep -iE '^(HTTP|server|content-type)'
+HTTP/1.1 200 OK
+Content-Type: text/html
+Server: nginx/1.24.0 (Ubuntu)
+
+$ curl -sS http://$DNS/whoami.txt
+i-02a60c706a65bddd7 us-east-1b 10.0.101.238
+
+$ curl -sS -o /dev/null -w 'Netdata   http://$DNS:8080/v1/   -> HTTP %{http_code}\n' http://$DNS:8080/v1/
+Netdata   http://$DNS:8080/v1/   -> HTTP 200
+
+$ curl -sS http://$DNS:8080/api/v1/info | grep -E '"version"|"os_name"|"os_version"|"cores_total"|"ram_total"|"mirrored_hosts"'
+    "version":"v1.43.2",
+    "mirrored_hosts":["ip-10-0-101-238"],
+    "os_name":"Ubuntu",
+    "os_version":"24.04.5 LTS (Noble Numbat)",
+    "cores_total":"1",
+    "ram_total":"998973440",
+
+$ aws ec2 describe-instances --filters Name=tag:Name,Values=resto Name=instance-state-name,Values=running --query 'Reservations[].Instances[].{Instance:InstanceId,IpPrivee:PrivateIpAddress,IpPublique:PublicIpAddress||`aucune (subnet prive)`}' --output table
+------------------------------------------------------------------
+|                        DescribeInstances                       |
++----------------------+---------------+-------------------------+
+|       Instance       |   IpPrivee    |       IpPublique        |
++----------------------+---------------+-------------------------+
+|  i-02a60c706a65bddd7 |  10.0.101.238 |  aucune (subnet prive)  |
++----------------------+---------------+-------------------------+
+

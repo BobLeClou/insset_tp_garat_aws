@@ -1,0 +1,49 @@
+# Etape 8 - Test de charge (scale-out puis scale-in) — 2026-12-11 10:06:49 UTC
+# Regles : CPU moyen >= 20% pendant 2 min -> +1 instance ; < 20% pendant 2 min -> -1 instance (min 1, max 2)
+$ ssh -J ubuntu@54.172.158.120 ubuntu@10.0.101.106 'stress --cpu 1 --timeout 600'   # 10 min de CPU a 100%
+connecte sur ip-10-0-101-106
+stress lance : 2 processus
+
+# Suivi toutes les 20 s : heure UTC | CPU moyen ASG (CloudWatch, derniere minute) | etat des alarmes | instances desirees/en service | cibles saines
+10:07:06 | CPU   0.0% | cpu-high=OK                cpu-low=ALARM             | ASG 1/1 | ALB healthy=1
+10:07:36 | CPU   0.0% | cpu-high=OK                cpu-low=ALARM             | ASG 1/1 | ALB healthy=1
+10:08:14 | CPU  48.5% | cpu-high=OK                cpu-low=OK                | ASG 1/1 | ALB healthy=1
+10:08:52 | CPU  48.5% | cpu-high=OK                cpu-low=OK                | ASG 1/1 | ALB healthy=1
+10:09:21 | CPU  99.5% | cpu-high=ALARM             cpu-low=OK                | ASG 1/1 | ALB healthy=1
+          >> capture 20-netdata-cpu-100.png (Netdata sous charge)
+10:10:24 | CPU  99.5% | cpu-high=ALARM             cpu-low=OK                | ASG 1/1 | ALB healthy=1
+10:11:02 | CPU  99.6% | cpu-high=ALARM             cpu-low=OK                | ASG 1/1 | ALB healthy=1
+10:11:37 | CPU  99.6% | cpu-high=ALARM             cpu-low=OK                | ASG 2/2 | ALB healthy=1
+10:12:17 | CPU  49.8% | cpu-high=ALARM             cpu-low=OK                | ASG 2/2 | ALB healthy=2
+
+# >> SCALE-OUT : 2 instances en service et saines. Repartition de 10 requetes :
+$ for i in $(seq 10); do curl -s http://$DNS/whoami.txt; done | sort | uniq -c
+      5 i-0364f1515a60efc8b us-east-1b 10.0.101.106
+      5 i-0d871a82fc4767b98 us-east-1c 10.0.102.252
+2026-12-11T10:11:15.472000+00:00	At 2026-12-11T10:11:05Z a monitor alarm resto-cpu-high in state ALARM triggered policy resto-scale-out changing the desired c
+apacity from 1 to 2.  At 2026-12-11T10:11:13Z an instance was started in response to a difference between desired and actual capacity, increasing the capacity from 1
+ to 2.
+
+10:13:39 | CPU  58.6% | cpu-high=ALARM             cpu-low=OK                | ASG 2/2 | ALB healthy=2
+10:14:09 | CPU  51.5% | cpu-high=ALARM             cpu-low=OK                | ASG 2/2 | ALB healthy=2
+10:14:40 | CPU  51.5% | cpu-high=ALARM             cpu-low=OK                | ASG 2/2 | ALB healthy=2
+10:15:13 | CPU  51.4% | cpu-high=ALARM             cpu-low=OK                | ASG 2/2 | ALB healthy=2
+10:15:43 | CPU  51.4% | cpu-high=ALARM             cpu-low=OK                | ASG 2/2 | ALB healthy=2
+10:16:11 | CPU  51.4% | cpu-high=ALARM             cpu-low=OK                | ASG 2/2 | ALB healthy=2
+10:16:41 | CPU  51.4% | cpu-high=ALARM             cpu-low=OK                | ASG 2/2 | ALB healthy=2
+10:17:14 | CPU  51.4% | cpu-high=ALARM             cpu-low=OK                | ASG 2/2 | ALB healthy=2
+10:17:44 | CPU  51.4% | cpu-high=ALARM             cpu-low=OK                | ASG 2/2 | ALB healthy=2
+10:18:13 | CPU  29.3% | cpu-high=ALARM             cpu-low=OK                | ASG 2/2 | ALB healthy=2
+10:18:43 | CPU  29.3% | cpu-high=ALARM             cpu-low=OK                | ASG 2/2 | ALB healthy=2
+10:19:15 | CPU   3.5% | cpu-high=OK                cpu-low=OK                | ASG 2/2 | ALB healthy=2
+10:19:48 | CPU   3.5% | cpu-high=OK                cpu-low=OK                | ASG 2/2 | ALB healthy=2
+10:20:27 | CPU   3.5% | cpu-high=OK                cpu-low=ALARM             | ASG 1/1 | ALB healthy=1
+
+# >> SCALE-IN : retour a 1 instance.
+2026-12-11T10:20:08.967000+00:00	At 2026-12-11T10:20:03Z a monitor alarm resto-cpu-low in state ALARM triggered policy resto-scale-in changing the desired cap
+acity from 2 to 1.  At 2026-12-11T10:20:08Z an instance was taken out of service in response to a difference between desired and actual capacity, shrinking the capac
+ity from 2 to 1.  At 2026-12-11T10:20:08Z instance i-0d871a82fc4767b98 was selected for termination.
+$ curl -s http://$DNS/whoami.txt
+i-0364f1515a60efc8b us-east-1b 10.0.101.106
+
+# Fin du test — 2026-12-11 10:21:01 UTC

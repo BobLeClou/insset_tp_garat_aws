@@ -1,0 +1,33 @@
+# Description du load balancer pour le catalogue Backstage
+# (https://backstage.io/docs/features/software-catalog/descriptor-format)
+apiVersion: backstage.io/v1alpha1
+kind: Resource
+metadata:
+  name: resto-alb-public
+  title: ALB resto-alb-public
+  description: >-
+    Application Load Balancer public du site Restaurant (TP INSSET autoscaling).
+    Port 80 vers nginx (:8080) et port 8080 vers Netdata (:19999), devant
+    l'Auto Scaling Group resto-asg (1 a 2 instances, scaling CPU a 20 %).
+  annotations:
+    github.com/project-slug: BobLeClou/insset_tp_garat_aws
+  tags:
+    - aws
+    - alb
+    - load-balancer
+    - autoscaling
+    - terraform
+  links:
+    - url: http://resto-alb-public-392292655.us-east-1.elb.amazonaws.com/
+      title: Site Restaurant
+      icon: web
+    - url: http://resto-alb-public-392292655.us-east-1.elb.amazonaws.com:8080/v1/
+      title: Netdata
+      icon: dashboard
+    - url: https://github.com/BobLeClou/insset_tp_garat_aws
+      title: Repository
+      icon: github
+spec:
+  type: load-balancer
+  owner: devops
+  lifecycle: experimental

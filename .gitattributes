@@ -1,0 +1,3 @@
+# Les scripts exécutés sur les instances Linux doivent garder des fins de ligne LF
+*.sh text eol=lf
+*.tf text eol=lf

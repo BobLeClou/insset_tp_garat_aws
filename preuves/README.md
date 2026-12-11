@@ -20,6 +20,7 @@ sur l'infrastructure déployée par ce dépôt (`1-vpc`, `2-ami`, `3-autoscaling
 | 4 | Autoscaling fonctionnel, policies CloudWatch ≥ 20 % / < 20 % | [05](#4-auto-scaling-group), [08](#7-test-de-charge-scale-out-puis-scale-in), [30–32](#8-graphes-cloudwatch), [09](#9-historique-aws) | ✅ 1→2 instances sous charge, 2→1 au repos (2 fois) |
 | + | Auto-réparation | [07](#6-auto-réparation) | ✅ Instance détruite remplacée en ~1 min 30 |
 | 5 | c5.large + vegeta à 1 500 req/s | [10, 41–45](#10-partie-5-vegeta-à-1500-reqs-depuis-une-c5large) | ✅ 450 001 requêtes, 100 % de 200, p99 2,7 ms, scale-out 1→2 puis scale-in |
+| 5 bis | ALB enregistré dans Backstage | [50](#11-enregistrement-de-lalb-dans-backstage) | ✅ `resource:default/garat-alb` dans `backstage.sandbox.ggops.com` |
 
 ---
 
@@ -221,6 +222,24 @@ Temps de réponse des instances vu par l'ALB :
 
 Fichiers bruts : [`10-vegeta-rapport.json`](logs/10-vegeta-rapport.json) (rapport final) et
 [`10-vegeta-report-every-1s.txt`](logs/10-vegeta-report-every-1s.txt) (rapport cumulé, seconde par seconde).
+
+## 11. Enregistrement de l'ALB dans Backstage
+
+Le load balancer est décrit dans [`catalog-info.yaml`](../catalog-info.yaml) (entité `Resource`
+de type `load-balancer`, propriétaire `demo-team`, même convention que les autres ressources
+du catalogue). Le dépôt est publié en miroir sur
+[GitHub](https://github.com/BobLeClou/insset_tp_garat_aws), seule source que ce Backstage
+sait lire. Le fichier a été enregistré via *Register Existing Component* :
+
+```
+https://github.com/BobLeClou/insset_tp_garat_aws/blob/main/catalog-info.yaml
+```
+
+Résultat : l'entité **`resource:default/garat-alb`** (« ALB public Resto (GARAT) »), avec sa
+description, ses tags et des liens vers le site, Netdata et le code source :
+<https://backstage.sandbox.ggops.com/catalog/default/resource/garat-alb>
+
+![Backstage](captures/50-backstage-garat-alb.jpg)
 
 ---
 

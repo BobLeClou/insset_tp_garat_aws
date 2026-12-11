@@ -3,8 +3,8 @@
 apiVersion: backstage.io/v1alpha1
 kind: Resource
 metadata:
-  name: resto-alb-public
-  title: ALB resto-alb-public
+  name: garat-alb
+  title: ALB public Resto (GARAT)
   description: >-
     Application Load Balancer public du site Restaurant (TP INSSET autoscaling).
     Port 80 vers nginx (:8080) et port 8080 vers Netdata (:19999), devant
@@ -29,5 +29,5 @@ metadata:
       icon: github
 spec:
   type: load-balancer
-  owner: devops
+  owner: demo-team
   lifecycle: experimental
